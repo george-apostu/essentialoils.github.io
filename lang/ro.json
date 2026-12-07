@@ -1,110 +1,110 @@
 {
     "meta": {
-        "title": "Ghid Uleiuri Esențiale & Rețete - Companionul Tău Complet pentru Bunăstarea Naturală",
-        "description": "Descoperă 650+ condiții de sănătate, 150+ uleiuri esențiale și 590+ amestecuri pentru difuzor — acum cu secțiuni dedicate Sarcină, Copii și Cancer. Ghidul tău complet pentru bunăstarea naturală cu protocoale de experți și urmărire inteligentă. Descarcă acum!",
-        "ogTitle": "Ghid Uleiuri Esențiale & Rețete - Companionul Tău Complet pentru Bunăstarea Naturală",
-        "ogDescription": "650+ condiții de sănătate • 150+ uleiuri • 590+ amestecuri • nou: secțiuni Sarcină, Copii și Cancer. Aplicația definitivă de aromaterapie pentru bunăstarea naturală. Descarcă gratuit!",
-        "twitterTitle": "Aplicație Ghid Uleiuri Esențiale & Rețete",
-        "twitterDescription": "650+ condiții de sănătate • 150+ uleiuri • 590+ amestecuri • nou: secțiuni Sarcină, Copii și Cancer. Companionul tău complet pentru bunăstarea naturală."
+        "title": "Ghid Uleiuri Esențiale & Rețete – Referință de aromaterapie și rețete",
+        "description": "Explorează 150+ uleiuri esențiale, 590+ rețete pentru difuzor și note de siguranță pentru sarcină și copii. O referință educativă de aromaterapie, cu amestecuri și o listă de cumpărături.",
+        "ogTitle": "Ghid Uleiuri Esențiale & Rețete – Referință de aromaterapie și rețete",
+        "ogDescription": "150+ uleiuri · 590+ rețete pentru difuzor · note de siguranță pentru sarcină și copii. O referință educativă de aromaterapie. Evaluare 4,9.",
+        "twitterTitle": "Ghid Uleiuri Esențiale & Rețete",
+        "twitterDescription": "150+ uleiuri, 590+ rețete pentru difuzor și note de siguranță. O referință educativă de aromaterapie. Evaluare 4,9."
     },
     "nav": {
         "home": "Acasă",
         "benefits": "Beneficii",
-        "health": "Sănătate",
+        "health": "Idei",
         "howToUse": "Cum să Folosești",
         "faq": "Întrebări Frecvente",
         "download": "Descarcă",
         "getTheApp": "Obține Aplicația"
     },
     "hero": {
-        "headline": "Ghidul Tău Complet pentru Bunăstarea Naturală",
-        "subheadline": "Descoperă 650+ condiții de sănătate, 150+ uleiuri esențiale și secțiuni dedicate Sarcină, Copii și Cancer - totul într-o aplicație frumos proiectată. Transformă-ți călătoria spre bunăstare astăzi.",
+        "headline": "Referința ta de aromaterapie și rețete",
+        "subheadline": "Explorează 150+ uleiuri esențiale, 590+ rețete pentru difuzor și note de siguranță pentru sarcină și copii — un ghid practic pentru amestecuri, învățare și rutine aromate de zi cu zi.",
         "downloadAppStore": "Descarcă Gratuit pe App Store",
         "downloadAppStoreMobile": "Descarcă Gratuit<br>pe App Store",
-        "subscribeTips": "Abonează-te pentru Sfaturi de Bunăstare",
-        "subscribeTipsMobile": "Abonează-te pentru Sfaturi<br>de Bunăstare"
+        "subscribeTips": "Primește note de aromaterapie",
+        "subscribeTipsMobile": "Primește note de<br>aromaterapie"
     },
     "benefits": {
         "section1": {
-            "title": "Găsește Soluții Naturale pentru 650+ Condiții de Sănătate",
-            "description": "De la răceli și insomnie până la anxietate și probleme digestive - acum cu ghiduri de siguranță dedicate pentru sarcină, copii mici și suportul în cancer - descoperă protocoale cercetate medical care te ajută să abordezi natural bunăstarea în fiecare etapă a vieții. Fiecare condiție include metode de aplicare, note de siguranță și recomandări de experți.",
-            "highlight": "Nu mai ghici. Începe să vindeci cu încredere."
+            "title": "O bibliotecă de utilizări tradiționale",
+            "description": "Răsfoiește note de aromaterapie tradițională despre rutine de zi cu zi, odihnă și atmosfera unei camere, plus note de siguranță pentru sarcină și copii. Fiecare fișă este o referință educativă: cum au folosit oamenii un ulei în difuzor sau, diluat, pe piele, și ce este bine de evitat. Nu este un plan de tratament.",
+            "highlight": "Află utilizările tradiționale. Citește mai întâi notele de siguranță."
         },
         "kidsPregnancy": {
-            "title": "Ghiduri Blânde pentru Copii și Sarcină",
-            "description": "Secțiuni dedicate pentru bebeluși și copii, precum și pentru sarcină, travaliu și naștere - cu recomandări de diluare și dozaj în funcție de vârstă și trimestru. De la îngrijirea pielii și durerile de burtică până la nopțile agitate și greața matinală, fiecare protocol include note clare de siguranță despre ce să folosești, cum să diluezi și ce uleiuri să eviți.",
-            "highlight": "Siguranța pe primul loc, pentru familia ta în creștere."
+            "title": "Note de siguranță pentru copii și sarcină",
+            "description": "Note educative pentru bebeluși, copii și sarcină, cu idei de diluare după vârstă și trimestru și uleiuri pe care mulți aleg să le evite. Discutați cu un profesionist din domeniul sănătății înainte de a folosi uleiuri esențiale la copii sau în sarcină. Este o referință, nu un plan de îngrijire.",
+            "highlight": "Note de siguranță pentru familie — nu sfat medical."
         },
         "section2": {
-            "title": "Cunoștințe de Experți la Îndemână",
-            "description": "Accesează profiluri detaliate pentru 150+ uleiuri esențiale. Învață despre beneficiile terapeutice, considerentele de siguranță și metodele de aplicare. Fie că ești începător sau entuziast experimentat, găsește tot ce ai nevoie pentru a folosi uleiurile în siguranță și eficient.",
-            "highlight": "Enciclopedia ta de aromaterapie din buzunar."
+            "title": "Fișe de uleiuri în buzunar",
+            "description": "Citește fișe pentru 150+ uleiuri esențiale. Vezi cum este folosit tradițional fiecare ulei, plus note de siguranță pentru difuzor și pentru contactul diluat cu pielea. Util dacă ești la început sau dacă amesteci deja.",
+            "highlight": "Referința ta de aromaterapie de buzunar."
         },
         "section3": {
             "title": "Nu Rămâne Niciodată Fără Favorite",
             "description": "Urmărește colecția ta personală de uleiuri și vezi instantaneu ce rețete pentru difuzor poți prepara cu uleiurile pe care le ai deja. Ține o listă de cumpărături cu istoricul achizițiilor și primește sugestii inteligente de reaprovizionare, ca să știi mereu ce să cumperi în continuare.",
-            "highlight": "Bunăstare fără griji."
+            "highlight": "Colecția ta, gata când amesteci."
         },
         "section4": {
-            "title": "Creează Atmosfere Perfecte",
-            "description": "Accesează 590+ amestecuri pentru difuzor create de experți pentru concentrare, calm, energie, somn și dispoziție. Salvează favoritele tale, creează amestecuri personalizate folosind inventarul tău și transformă orice spațiu cu puterea aromaterapiei.",
-            "highlight": "Amestecul potrivit pentru fiecare moment."
+            "title": "Alege parfumul unei camere",
+            "description": "Deschide 590+ rețete pentru difuzor pe care mulți le folosesc pentru o cameră mai luminoasă, o senzație de calm sau o seară liniștită. Salvează favorite și creează amestecuri din uleiurile pe care le ai deja.",
+            "highlight": "Un amestec pentru moment."
         },
         "section5": {
-            "title": "Ghidare Zilnică pentru Călătoria Ta de Bunăstare",
-            "description": "Primește spot-uri zilnice personalizate de uleiuri, sfaturi de bunăstare și recomandări de utilizare. Descoperă noi modalități de a încorpora uleiurile esențiale în rutina ta și explorează beneficii de care nu știai că există.",
-            "highlight": "Îți dezvoltă cunoștințele în fiecare zi."
+            "title": "Un ulei de explorat în fiecare zi",
+            "description": "Primește zilnic un ulei în prim-plan și note practice despre utilizarea aromatică tradițională. Vezi cum aduc oamenii uleiurile esențiale în rutine obișnuite — ca educație, nu ca o promisiune de rezultate.",
+            "highlight": "Învață câte puțin în fiecare zi."
         }
     },
     "healthBenefits": {
-        "title": "Transformă-ți Sănătatea Natural",
-        "subtitle": "Descoperă cum uleiurile esențiale pot susține călătoria ta de bunăstare",
+        "title": "Idei aromate pentru fiecare zi",
+        "subtitle": "Utilizări tradiționale pe care mulți le explorează. Informație educativă, nu sfat medical.",
         "cards": {
             "sleep": {
-                "title": "Somn Mai Bun",
-                "description": "Adormi mai repede și trezește-te odihnit cu amestecuri calmante ca lavandă și cedru."
+                "title": "Seri liniștite",
+                "description": "Mulți difuzează lavandă sau cedru seara. Folosit tradițional pentru a susține o senzație de calm la culcare."
             },
             "stress": {
-                "title": "Stres Redus",
-                "description": "Găsește pace și echilibru cu uleiuri anti-anxietate ca bergamotă și ylang-ylang."
+                "title": "O senzație de calm",
+                "description": "Mulți folosesc bergamotă sau ylang ylang când vor un moment mai liniștit. Aceste arome sunt folosite tradițional pentru a susține o senzație de calm."
             },
             "focus": {
-                "title": "Concentrare Îmbunătățită",
-                "description": "Crește concentrarea și productivitatea natural cu mentă și lămâie."
+                "title": "O cameră mai luminoasă",
+                "description": "Mulți difuzează mentă sau lămâie când vor o atmosferă mai proaspătă pentru citit sau lucru."
             },
             "immune": {
-                "title": "Suport Imunitar",
-                "description": "Întărește apărarea naturală a corpului tău cu arbore de ceai și eucalipt."
+                "title": "Arome limpezi și proaspete",
+                "description": "Mulți difuzează arbore de ceai sau eucalipt pentru un miros curat și proaspăt în cameră. Folosit tradițional în rutine aromate."
             },
             "pain": {
-                "title": "Ameliorarea Durerii",
-                "description": "Calmează durerile de cap, tensiunea musculară și disconfortul cu tămâie și mușețel."
+                "title": "Ritualuri liniștite",
+                "description": "Mulți folosesc tămâie sau mușețel diluate pe piele, ca parte a unui ritual liniștit. Urmează notele de siguranță și fă mai întâi un test pe piele."
             },
             "mood": {
-                "title": "Elevarea Dispoziției",
-                "description": "Ridica-ți spiritul și combate dispoziția scăzută cu uleiuri citrice ca portocală și grepfrut."
+                "title": "O atmosferă mai ușoară",
+                "description": "Mulți folosesc uleiuri citrice precum portocala sau grepfrutul când vor o atmosferă mai ușoară. Folosite tradițional pentru un miros plăcut."
             }
         }
     },
     "howToUse": {
-        "title": "Modalități Simple de a Folosi Uleiurile Esențiale",
-        "subtitle": "Metode ușoare pentru beneficii maxime",
+        "title": "Moduri simple de a te bucura de uleiurile esențiale",
+        "subtitle": "Idei aromate și contact diluat cu pielea — nu pentru înghițire",
         "methods": {
             "diffusion": {
                 "title": "Difuzare",
-                "description": "Adaugă 3-5 picături în difuzor pentru beneficii în întreaga cameră. Perfect pentru a crea atmosferă și a te bucura de aromaterapie în spațiul tău."
+                "description": "Pune 3–5 picături într-un difuzor ca să parfumezi o cameră. Un mod simplu de a te bucura de aromaterapie într-un spațiu."
             },
             "topical": {
                 "title": "Aplicare Topic",
-                "description": "Diluează cu ulei purtător și aplică pe punctele de puls, tâmple sau zonele afectate. Efectuează întotdeauna mai întâi un test pe piele."
+                "description": "Diluează cu un ulei purtător și aplică pe punctele de puls sau pe tâmple. Fă întotdeauna mai întâi un test pe piele."
             },
             "inhalation": {
                 "title": "Inhalare",
-                "description": "Respiră direct din sticlă, folosește un difuzor sau adaugă într-un bol cu apă caldă pentru inhalare cu aburi."
+                "description": "Miroase uleiul din sticluță sau folosește un difuzor. Pentru abur, pune câteva picături într-un bol cu apă fierbinte și inspiră vaporii cu grijă. Nu înghiți apa și nici uleiul."
             },
             "bath": {
                 "title": "Baie",
-                "description": "Adaugă 5-10 picături într-o baie caldă pentru relaxare. Amestecă cu săruri Epsom sau ulei purtător înainte de a adăuga în apă."
+                "description": "Amestecă 5–10 picături cu un ulei purtător sau săruri Epsom, apoi adaugă amestecul într-o baie caldă."
             }
         }
     },
@@ -114,23 +114,23 @@
         "questions": [
             {
                 "question": "Ce sunt uleiurile esențiale și cum funcționează?",
-                "answer": "Uleiurile esențiale sunt extracte concentrate de plante care captează parfumul natural și proprietățile benefice ale plantelor. Funcționează prin aromaterapie (inhalare) sau aplicare topic, interacționând cu sistemele corpului tău pentru a promova bunăstarea. Fiecare ulei conține compuși unici care pot susține sănătatea fizică și emoțională."
+                "answer": "Uleiurile esențiale sunt extracte concentrate de plante care poartă mirosul unei plante. Oamenii le folosesc în aromaterapie, bucurându-se de miros sau diluându-le înainte să atingă pielea. Această aplicație explică utilizări tradiționale și note de siguranță. Nu prezintă uleiurile ca medicament."
             },
             {
-                "question": "Este sigur să folosesc uleiurile esențiale intern?",
-                "answer": "Utilizarea internă a uleiurilor esențiale trebuie făcută doar sub îndrumarea unui profesionist medical calificat sau a unui aromaterapeut certificat. Deși unele uleiuri sunt recunoscute în general ca sigure pentru utilizare internă în cantități mici, altele pot fi toxice. Aplicația noastră oferă informații de siguranță pentru fiecare ulei, dar consultă întotdeauna un profesionist înainte de utilizarea internă."
+                "question": "Această aplicație recomandă să înghiți uleiuri esențiale?",
+                "answer": "Nu. Această aplicație nu recomandă să înghiți uleiuri esențiale și nici să le adaugi în mâncare sau băutură. Unele uleiuri sunt toxice dacă sunt înghițite. Întrebările despre uzul intern țin de un profesionist calificat din domeniul sănătății. Notele de siguranță din aplicație sunt doar educative."
             },
             {
                 "question": "Cum aleg uleiul esențial potrivit pentru nevoile mele?",
-                "answer": "Aplicația noastră face ușor! Caută printre 650+ condiții de sănătate pentru a găsi uleiuri recomandate, sau răsfoiește baza noastră de date de 150+ uleiuri esențiale după beneficiile lor. Fiecare profil de ulei include proprietăți terapeutice, considerente de siguranță și utilizări recomandate. Începe cu uleiuri populare ca lavanda pentru relaxare sau mentă pentru energie."
+                "answer": "Răsfoiește notele de utilizare tradițională sau biblioteca de 150+ uleiuri. Fiecare fișă acoperă utilizarea aromatică tradițională, contactul diluat cu pielea și notele de siguranță. Mulți încep cu lavanda pentru un miros calm sau cu menta pentru un miros proaspăt."
             },
             {
                 "question": "Care este diferența dintre uleiurile pure și sintetice?",
-                "answer": "Uleiurile esențiale pure sunt extracte de plante 100% naturale fără aditivi sau compuși sintetici. Uleiurile sintetice sunt fragranțe create în laborator care pot mirosi similar dar lipsesc de beneficii terapeutice. Uleiurile pure sunt testate pentru puritate și potență, asigurându-te că obții toate beneficiile de bunăstare. Aplicația noastră te ajută să identifici indicatorii de calitate pentru fiecare ulei."
+                "answer": "Uleiurile esențiale pure sunt extracte de plante fără parfum sintetic adăugat. Parfumurile sintetice pot mirosi asemănător, dar nu sunt același extract de plantă. Această aplicație este o referință pentru utilizarea aromatică tradițională. Nu promite un rezultat de sănătate."
             },
             {
                 "question": "Pot folosi uleiuri esențiale în timpul sarcinii?",
-                "answer": "Unele uleiuri esențiale trebuie evitate în timpul sarcinii, mai ales în primul trimestru. Opțiunile sigure includ de obicei lavanda, mușețelul și ylang-ylang când sunt diluate corect. Consultă întotdeauna medicul tău înainte de a folosi uleiuri esențiale în timpul sarcinii. Aplicația noastră include acum o secțiune Sarcină dedicată, cu note de siguranță pe trimestre, recomandări de dozaj și uleiuri de evitat."
+                "answer": "Unele uleiuri esențiale este mai bine să fie evitate în sarcină, mai ales în primul trimestru. Secțiunea despre sarcină este o referință de siguranță, cu note de diluare și uleiuri pe care mulți le evită. Nu este sfat medical. Discutați cu un profesionist din domeniul sănătății înainte de a folosi orice ulei esențial în sarcină."
             },
             {
                 "question": "Cum să-mi păstrez uleiurile esențiale?",
@@ -142,15 +142,15 @@
             },
             {
                 "question": "Pot copiii folosi uleiurile esențiale în siguranță?",
-                "answer": "Da, dar cu precauție suplimentară. Pielea copiilor este mai sensibilă, așa că folosește întotdeauna rapoarte de diluare mai mari (1 picătură per lingură de ulei purtător pentru vârste de 2+ ani). Unele uleiuri ca eucaliptul și menta trebuie evitate pentru copiii mici. Aplicația noastră include acum o secțiune Copii dedicată, cu recomandări de dozaj pe vârstă și ghiduri de siguranță pentru fiecare ulei esențial."
+                "answer": "Pielea copiilor este mai sensibilă, iar unele uleiuri, între care eucaliptul și menta, sunt adesea evitate la copiii mici. Secțiunea pentru copii este o referință educativă de siguranță, cu note pe vârste. Discutați cu un profesionist din domeniul sănătății înainte de a folosi uleiuri esențiale la copii. Această aplicație nu indică o doză pentru un copil."
             },
             {
                 "question": "Câte picături de ulei esențial să folosesc?",
-                "answer": "Depinde de utilizare: Pentru difuzare, folosește 3-5 picături per 100ml de apă. Pentru aplicare topic, folosește o diluare de 1-3% (3-6 picături per linguriță de ulei purtător pentru adulți). Pentru băi, folosește 5-10 picături amestecate cu un dispersant ca săruri Epsom. Aplicația noastră oferă recomandări specifice pentru fiecare metodă de aplicare."
+                "answer": "Pentru un difuzor, o notă educativă obișnuită este 3–5 picături în rezervorul de apă. Pentru pielea unui adult, o notă obișnuită este o diluție de 1–3% într-un ulei purtător. Pentru baie, amestecă 5–10 picături cu un ulei purtător sau săruri înainte să atingă apa. Sunt note educative despre miros și piele, nu o doză pentru o afecțiune."
             },
             {
                 "question": "Care sunt cele mai bune uleiuri esențiale pentru începători?",
-                "answer": "Uleiuri excelente pentru începători includ: Lavanda (relaxare, somn), Menta (energie, dureri de cap), Lămâia (dispoziție, curățare), Arborele de ceai (suport cutanat, imunitate) și Tămâia (bunăstare generală). Aceste uleiuri versatile au multiple utilizări și sunt în general sigure când sunt diluate corect. Aplicația noastră prezintă ghiduri și rețete pentru începători."
+                "answer": "Puncte de plecare obișnuite: lavanda pentru un miros calm și rutine de seară, menta pentru un miros proaspăt, lămâia pentru un miros luminos și curățenia casei, arborele de ceai pentru rutine de îngrijire a pielii după un test, și tămâia ca ulei aromatic clasic. Diluează înainte de contactul cu pielea. Nu este un ghid de tratament."
             },
             {
                 "question": "Cât timp țin uleiurile esențiale?",
@@ -158,33 +158,33 @@
             },
             {
                 "question": "Pot amesteca diferite uleiuri esențiale împreună?",
-                "answer": "Absolut! Amestecarea uleiurilor poate crea efecte sinergice și arome personalizate. Aplicația noastră include 590+ amestecuri pentru difuzor create de experți și îți permite să creezi și salvezi propriile combinații. Începe cu amestecuri simple de 2-3 uleiuri și urmează ghidurile noastre de amestecare pentru rezultate echilibrate și eficiente."
+                "answer": "Da. Amestecarea creează un miros propriu. Aplicația include 590+ rețete pentru difuzor și îți permite să le salvezi pe ale tale. Începe cu două sau trei uleiuri."
             },
             {
                 "question": "Care este diferența dintre difuzare și aplicare topic?",
-                "answer": "Difuzarea eliberează molecule de ulei în aer pentru inhalare, afectând dispoziția și sistemul respirator. Este grozavă pentru atmosferă și purificarea aerului. Aplicarea topic implică aplicarea uleiurilor diluate pe piele pentru beneficii țintite. Ambele metode au avantaje unice, iar aplicația noastră oferă ghidare detaliată pentru fiecare abordare."
+                "answer": "Difuzarea trimite mirosul în aer. Mulți o folosesc pentru atmosfera unei camere. Aplicarea pe piele înseamnă un ulei diluat: este nevoie de un ulei purtător și de un test pe piele. Aplicația le explică pe ambele ca note educative. Nu recomandă înghițirea uleiurilor."
             },
             {
-                "question": "Recomandările voastre se bazează pe cercetare științifică?",
-                "answer": "Baza noastră de date include informații din cercetare revizuită de experți, utilizare tradițională și practici de aromaterapie certificate. Deși uleiurile esențiale oferă suport de bunăstare, conținutul nostru este doar informativ și nu este destinat să diagnosticheze, trateze sau vindece nicio condiție. Consultă întotdeauna profesioniști medicali pentru îngrijorări medicale."
+                "question": "De unde provin notele din aplicație?",
+                "answer": "Fișele se bazează pe literatură de aromaterapie și pe utilizarea tradițională. Sunt doar informații educative. Această aplicație nu diagnostichează, nu tratează, nu vindecă și nu previne nicio boală. Discutați cu un profesionist din domeniul sănătății despre întrebările medicale."
             },
             {
                 "question": "Cum mă poate ajuta aplicația Uleiuri Esențiale?",
-                "answer": "Aplicația noastră este companionul tău complet de bunăstare! Accesează 650+ condiții de sănătate cu uleiuri recomandate, explorează 150+ profiluri de uleiuri esențiale, descoperă 590+ amestecuri pentru difuzor, beneficiază de ghiduri de siguranță dedicate pentru sarcină, copii și suportul în cancer, urmărește inventarul tău, primește sfaturi de bunăstare zilnice și salvează rețetele tale favorite. Descarcă gratuit pe iOS și Android pentru a începe călătoria ta de bunăstare naturală astăzi."
+                "answer": "Aplicația este o referință educativă de aromaterapie. Răsfoiește note de utilizare tradițională, 150+ fișe de uleiuri și 590+ rețete pentru difuzor. Citește note de siguranță pentru sarcină și copii, urmărește uleiurile pe care le ai și salvează rețete. Gratuit pe iOS și Android."
             }
         ]
     },
     "testimonials": {
         "title": "Iubit de Mii",
-        "subtitle": "Alătură-te comunității noastre de entuziaști de bunăstare",
+        "subtitle": "Oameni care amestecă și învață aromaterapie",
         "quotes": [
             {
-                "text": "Această aplicație mi-a transformat rutina de bunăstare! Protocoalele de sănătate sunt exacte, iar urmărirea inventarului meu de uleiuri îmi economisește mult timp. Recomand cu căldură pentru oricine ia în serios sănătatea naturală.",
+                "text": "Biblioteca de uleiuri și notele de siguranță sunt clare, iar urmărirea inventarului îmi economisește timp. O recomand oricui învață aromaterapie.",
                 "author": "Sarah Johnson",
                 "handle": "@sarahwellness"
             },
             {
-                "text": "Ca începător, ghidarea și rețetele de experți au făcut amestecarea pentru difuzor ușoară și distractivă. Funcția de căutare a aplicației mă ajută să găsesc rapid uleiuri pentru nevoi specifice.",
+                "text": "Ca începător, rețetele au făcut amestecurile pentru difuzor simple și plăcute. Căutarea mă ajută să găsesc repede un ulei sau o rețetă.",
                 "author": "Lisa Chen",
                 "handle": "@lisaromatherapy"
             },
@@ -194,15 +194,15 @@
                 "handle": "@emilyoils"
             },
             {
-                "text": "Cele 650+ condiții de sănătate și protocoale sunt un schimbător de joc. Acum pot găsi soluții naturale pentru probleme comune cu ghidare cercetată medical. Perfect pentru nevoile mele zilnice de bunăstare!",
+                "text": "Biblioteca de utilizări tradiționale este ușor de răsfoit, iar notele de siguranță îmi amintesc să verific înainte să difuzez sau să diluez. A devenit referința mea de aromaterapie de zi cu zi.",
                 "author": "Anna Rivera",
-                "handle": "@annanaturalhealth"
+                "handle": "@annarecipes"
             }
         ]
     },
     "download": {
-        "title": "Începe Călătoria Ta de Bunăstare Astăzi",
-        "subtitle": "Descarcă acum și obține acces instant la 650+ condiții de sănătate, 150+ uleiuri și secțiuni dedicate Sarcină, Copii și Cancer",
+        "title": "Începe să explorezi azi",
+        "subtitle": "Descarcă referința educativă: 150+ uleiuri, 590+ rețete pentru difuzor și note de siguranță pentru sarcină și copii. Evaluare 4,9.",
         "button": "Descarcă Gratuit pe App Store",
         "buttonMobile": "Descarcă Gratuit<br>pe App Store",
         "appStoreAlt": "Descarcă pe App Store",
@@ -217,20 +217,20 @@
         "emailTitle": "Distribuie prin Email"
     },
     "subscribe": {
-        "title": "Primește Sfaturi de Bunăstare Săptămânale",
-        "subtitle": "Abonează-te pentru promoții exclusive, rețete noi de amestecuri și sfaturi de sănătate de experți livrate în inbox-ul tău",
+        "title": "Note de aromaterapie pe e-mail",
+        "subtitle": "Din când în când, rețete, noutăți despre aplicație și note educative. Fără sfat medical.",
         "privacy": "Respectăm intimitatea ta. Dezabonează-te oricând."
     },
     "footer": {
         "about": {
             "title": "Despre Ghid Uleiuri Esențiale & Rețete.",
-            "description": "Uleiuri esențiale, aromaterapie și rețete pentru difuzor - totul într-o aplicație inteligentă care face bunăstarea simplă și eficientă. Cunoștințe de experți, unelte inteligente și sfaturi practice pentru călătoria ta de bunăstare naturală."
+            "description": "Uleiuri esențiale, rețete pentru difuzor și note de siguranță într-o singură aplicație — o referință educativă de aromaterapie pentru amestecuri și învățare."
         },
         "siteLinks": {
             "title": "Link-uri site.",
             "home": "Acasă",
             "benefits": "Beneficii",
-            "health": "Sănătate",
+            "health": "Idei",
             "howToUse": "Cum să Folosești",
             "faq": "Întrebări Frecvente",
             "download": "Descarcă",
@@ -244,7 +244,8 @@
         },
         "copyright": "© Copyright Ghid Uleiuri Esențiale & Rețete",
         "designBy": "Design de styleshout",
-        "disclaimer1": "Doar în scop informativ. Nu este destinat pentru diagnostic, tratament, vindecare sau prevenire medicală. Declarații neevaluate de Food and Drug Administration.",
+        "banner": "Doar informații educative, nu sfat medical. Această aplicație nu diagnostichează, nu tratează, nu vindecă și nu previne nicio boală. Discutați cu un profesionist din domeniul sănătății înainte de a folosi uleiuri esențiale, mai ales în sarcină, cu copii, animale de companie sau dacă aveți o afecțiune medicală.",
+        "disclaimer1": "Doar informații educative, nu sfat medical. Această aplicație nu diagnostichează, nu tratează, nu vindecă și nu previne nicio boală. Discutați cu un profesionist din domeniul sănătății înainte de a folosi uleiuri esențiale, mai ales în sarcină, cu copii, animale de companie sau dacă aveți o afecțiune medicală.",
         "disclaimer2": "Dezvoltat independent de Appostu SRL. Această aplicație conține conținut original și nu este afiliată, susținută sau sponsorizată de nicio companie sau marcă de uleiuri esențiale.",
         "backToTop": "Înapoi sus"
     },

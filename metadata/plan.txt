@@ -1,4 +1,4 @@
-Based on the inspection of the current website, app description, screenshots, and app URL, here is a detailed plan to revamp the website. The plan focuses on updating content to reflect the app's latest features (particularly the new "Health Conditions & Protocols" with 400+ conditions), replacing placeholder images with actual app screenshots, improving user engagement, and ensuring alignment with the app's branding and functionality.
+Based on the inspection of the current website, app description, screenshots, and app URL, here is a detailed plan to revamp the website. The plan focuses on updating content to reflect the app's latest features (an educational library of traditional uses, oil profiles, diffuser recipes, and safety notes), replacing placeholder images with actual app screenshots, improving user engagement, and ensuring alignment with the app's branding and functionality. Copy must stay an educational aromatherapy reference. Do not promise to heal, cure, treat, or prevent a disease, and do not list swallowing or dietary use as a method.
 
 Step-by-Step Roadmap
 High Priority Tasks
@@ -8,15 +8,15 @@ Rationale: The website currently uses placeholder images with yellow backgrounds
 
 Update homepage hero section
 
-Rationale: Emphasize the new Health Conditions & Protocols feature in the main headline and description to highlight the app's comprehensive wellness capabilities and attract users interested in natural health solutions.
+Rationale: Emphasize the oil library, diffuser recipes, and safety notes in the main headline and description. Present the app as an educational aromatherapy reference.
 
 Revise about section
 
-Rationale: Update the slider content to prominently feature the 400+ health conditions and medically researched protocols, aligning with the app's core value proposition of expert-reviewed, time-saving wellness tools.
+Rationale: Update the slider content to feature the educational library, oil profiles, diffuser recipes, and safety notes, along with inventory tracking and the shopping list. Do not describe the content as medically researched or as a way to treat a condition.
 
 Update features section content and screenshots
 
-Rationale: Refine feature descriptions to match the app description's latest details (e.g., specify 400+ conditions, 140+ oils, 100+ blends) and replace placeholders with mapped screenshots to provide visual proof of functionality.
+Rationale: Refine feature descriptions to match the app description's latest details (oil profiles, diffuser recipes, and safety notes) and replace placeholders with mapped screenshots to provide visual proof of functionality. Use screenshots that do not promise to treat a disease.
 
 Replace placeholder images in process section
 
@@ -50,6 +50,6 @@ Rationale: Verify the updated site works across devices and browsers to maintain
 
 Final review for branding alignment
 
-Rationale: Conduct a comprehensive check to ensure all content, images, and links reflect the app's essential-oil reference focus, wellness branding, and independent development by Appostu SRL.
+Rationale: Conduct a comprehensive check to ensure all content, images, and links reflect an educational aromatherapy reference, safety notes, and independent development by Appostu SRL.
 
 This roadmap prioritizes content accuracy and visual authenticity first, followed by engagement improvements and technical optimizations. Each step builds on the previous to create a cohesive, up-to-date website that effectively promotes the app's features.

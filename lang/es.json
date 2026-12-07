@@ -1,110 +1,110 @@
 {
     "meta": {
-        "title": "Guía de Aceites Esenciales y Recetas - Tu Compañero Completo para el Bienestar Natural",
-        "description": "Descubre 650+ condiciones de salud, 150+ aceites esenciales y 590+ mezclas para difusor — ahora con secciones dedicadas Embarazo, Niños y Cáncer. Tu guía completa para el bienestar natural con protocolos expertos y seguimiento inteligente. ¡Descarga ahora!",
-        "ogTitle": "Guía de Aceites Esenciales y Recetas - Tu Compañero Completo para el Bienestar Natural",
-        "ogDescription": "650+ condiciones de salud · 150+ aceites · 590+ mezclas · nuevo: secciones Embarazo, Niños y Cáncer. La aplicación de aromaterapia definitiva para el bienestar natural. ¡Descarga gratis!",
-        "twitterTitle": "App Guía de Aceites Esenciales y Recetas",
-        "twitterDescription": "650+ condiciones de salud · 150+ aceites · 590+ mezclas · nuevo: secciones Embarazo, Niños y Cáncer. Tu compañero completo para el bienestar natural."
+        "title": "Guía de Aceites Esenciales y Recetas – Referencia de aromaterapia y recetas",
+        "description": "Explora 150+ aceites esenciales, 590+ recetas para difusor y notas de seguridad para el embarazo y los niños. Una referencia educativa de aromaterapia, con mezclas y una lista de compras.",
+        "ogTitle": "Guía de Aceites Esenciales y Recetas – Referencia de aromaterapia y recetas",
+        "ogDescription": "150+ aceites · 590+ recetas para difusor · notas de seguridad para embarazo y niños. Una referencia educativa de aromaterapia. Valoración 4,9.",
+        "twitterTitle": "Guía de Aceites Esenciales y Recetas",
+        "twitterDescription": "150+ aceites, 590+ recetas para difusor y notas de seguridad. Una referencia educativa de aromaterapia. Valoración 4,9."
     },
     "nav": {
         "home": "Inicio",
         "benefits": "Beneficios",
-        "health": "Salud",
+        "health": "Ideas",
         "howToUse": "Cómo Usar",
         "faq": "FAQ",
         "download": "Descargar",
         "getTheApp": "Obtener la App"
     },
     "hero": {
-        "headline": "Tu Guía Completa para el Bienestar Natural",
-        "subheadline": "Descubre 650+ condiciones de salud, 150+ aceites esenciales y secciones dedicadas Embarazo, Niños y Cáncer - todo en una aplicación hermosamente diseñada. Transforma tu camino hacia el bienestar hoy.",
+        "headline": "Tu referencia de aromaterapia y recetas",
+        "subheadline": "Explora 150+ aceites esenciales, 590+ recetas para difusor y notas de seguridad para el embarazo y los niños — una guía práctica para mezclar, aprender y aromatizar el día a día.",
         "downloadAppStore": "Descargar Gratis en App Store",
         "downloadAppStoreMobile": "Descargar Gratis<br>en App Store",
-        "subscribeTips": "Suscribirse para Consejos de Bienestar",
-        "subscribeTipsMobile": "Suscribirse para Consejos<br>de Bienestar"
+        "subscribeTips": "Recibir notas de aromaterapia",
+        "subscribeTipsMobile": "Recibir notas de<br>aromaterapia"
     },
     "benefits": {
         "section1": {
-            "title": "Encuentra Soluciones Naturales para 650+ Condiciones de Salud",
-            "description": "Desde resfriados e insomnio hasta ansiedad y problemas digestivos - ahora con guías de seguridad dedicadas para el embarazo, los niños pequeños y el acompañamiento oncológico - descubre protocolos investigados médicamente que te ayudan a abordar el bienestar de forma natural en cada etapa de la vida. Cada condición incluye métodos de aplicación, notas de seguridad y recomendaciones de expertos.",
-            "highlight": "Deja de adivinar. Comienza a sanar con confianza."
+            "title": "Una biblioteca de usos tradicionales",
+            "description": "Consulta notas de aromaterapia tradicional sobre rutinas cotidianas, descanso y el ambiente de una habitación, además de notas de seguridad para el embarazo y los niños. Cada ficha es una referencia educativa: cómo se ha usado un aceite en el difusor o, diluido, en la piel, y qué conviene evitar. No es un plan de tratamiento.",
+            "highlight": "Conoce los usos tradicionales. Lee primero las notas de seguridad."
         },
         "kidsPregnancy": {
-            "title": "Guías Delicadas para Niños y Embarazo",
-            "description": "Secciones dedicadas a bebés y niños, y al embarazo y el parto - con orientación de dilución y dosificación según la edad y el trimestre. Desde el cuidado de la piel y los dolores de barriga hasta las noches inquietas y las náuseas matutinas, cada protocolo incluye notas de seguridad claras sobre qué usar, cómo diluir y qué aceites evitar.",
-            "highlight": "La seguridad primero, para tu familia que crece."
+            "title": "Notas de seguridad para niños y embarazo",
+            "description": "Notas educativas para bebés, niños y el embarazo, con ideas de dilución según la edad y el trimestre y aceites que muchas personas prefieren evitar. Consulte a un profesional sanitario antes de usar aceites esenciales con niños o durante el embarazo. Es una referencia, no un plan de cuidados.",
+            "highlight": "Notas de seguridad para tu familia — no es consejo médico."
         },
         "section2": {
-            "title": "Conocimiento Experto al Alcance de tu Mano",
-            "description": "Accede a perfiles detallados de 150+ aceites esenciales. Aprende sobre beneficios terapéuticos, consideraciones de seguridad y métodos de aplicación. Ya seas principiante o entusiasta experimentado, encuentra todo lo que necesitas para usar aceites de forma segura y efectiva.",
-            "highlight": "Tu enciclopedia de aromaterapia de bolsillo."
+            "title": "Fichas de aceites en el bolsillo",
+            "description": "Lee fichas de 150+ aceites esenciales. Mira cómo se ha usado tradicionalmente cada aceite, con notas de seguridad para el difusor y para el contacto diluido con la piel. Útil si empiezas o si ya preparas mezclas.",
+            "highlight": "Tu referencia de aromaterapia de bolsillo."
         },
         "section3": {
             "title": "Nunca te Quedes sin tus Favoritos",
             "description": "Lleva el control de tu colección personal de aceites y descubre al instante qué recetas para difusor puedes preparar con los aceites que ya tienes. Lleva una lista de compras con el historial de lo que ya compraste y recibe sugerencias inteligentes de reabastecimiento, para saber siempre qué comprar a continuación.",
-            "highlight": "Bienestar sin preocupaciones."
+            "highlight": "Tu colección, lista cuando mezclas."
         },
         "section4": {
-            "title": "Crea Atmósferas Perfectas",
-            "description": "Accede a más de 590 mezclas para difusor creadas por expertos para concentración, calma, energía, sueño y estado de ánimo. Guarda tus favoritos, crea mezclas personalizadas usando tu inventario y transforma cualquier espacio con el poder de la aromaterapia.",
-            "highlight": "La mezcla correcta para cada momento."
+            "title": "Elige el aroma de una habitación",
+            "description": "Abre 590+ recetas para difusor que muchas personas usan para una habitación más luminosa, una sensación de calma o una tarde tranquila. Guarda favoritas y crea tus mezclas con los aceites que ya tienes.",
+            "highlight": "Una mezcla para el momento."
         },
         "section5": {
-            "title": "Guía Diaria para tu Camino de Bienestar",
-            "description": "Recibe destacados diarios personalizados de aceites, consejos de bienestar y recomendaciones de uso. Descubre nuevas formas de incorporar aceites esenciales en tu rutina y explora beneficios que no sabías que existían.",
-            "highlight": "Haz crecer tu conocimiento cada día."
+            "title": "Un aceite para explorar cada día",
+            "description": "Recibe cada día un aceite destacado y notas prácticas sobre el uso aromático tradicional. Mira cómo muchas personas incorporan los aceites esenciales a rutinas cotidianas — para aprender, no como una promesa de resultados.",
+            "highlight": "Aprende un poco más cada día."
         }
     },
     "healthBenefits": {
-        "title": "Transforma tu Salud Naturalmente",
-        "subtitle": "Descubre cómo los aceites esenciales pueden apoyar tu camino de bienestar",
+        "title": "Ideas aromáticas para el día a día",
+        "subtitle": "Usos tradicionales que muchas personas exploran. Información educativa, no consejo médico.",
         "cards": {
             "sleep": {
-                "title": "Mejor Sueño",
-                "description": "Duérmete más rápido y despierta renovado con mezclas calmantes como lavanda y cedro."
+                "title": "Tardes tranquilas",
+                "description": "Muchas personas difunden lavanda o cedro por la tarde. De uso tradicional para acompañar una sensación de calma a la hora de descansar."
             },
             "stress": {
-                "title": "Estrés Reducido",
-                "description": "Encuentra paz y equilibrio con aceites anti-ansiedad como bergamota e ylang-ylang."
+                "title": "Una sensación de calma",
+                "description": "Muchas personas usan bergamota o ylang ylang cuando quieren un momento más tranquilo. Estos aromas se usan tradicionalmente para acompañar una sensación de calma."
             },
             "focus": {
-                "title": "Concentración Mejorada",
-                "description": "Aumenta concentración y productividad naturalmente con menta y limón."
+                "title": "Una habitación más luminosa",
+                "description": "Muchas personas difunden menta o limón cuando quieren un ambiente más fresco para leer o trabajar."
             },
             "immune": {
-                "title": "Soporte Inmunológico",
-                "description": "Fortalece las defensas naturales de tu cuerpo con árbol de té y eucalipto."
+                "title": "Aromas nítidos y frescos",
+                "description": "Muchas personas difunden árbol de té o eucalipto para un aroma limpio y fresco en una habitación. De uso tradicional en rutinas aromáticas."
             },
             "pain": {
-                "title": "Alivio del Dolor",
-                "description": "Alivia dolores de cabeza, tensión muscular y molestias con incienso y manzanilla."
+                "title": "Rituales tranquilos",
+                "description": "Muchas personas usan incienso o manzanilla diluidos en la piel como parte de un ritual tranquilo. Sigue las notas de seguridad y haz primero una prueba de parche."
             },
             "mood": {
-                "title": "Elevación del Ánimo",
-                "description": "Levanta tu espíritu y combate el ánimo bajo con aceites cítricos como naranja y toronja."
+                "title": "Un ambiente más ligero",
+                "description": "Muchas personas usan aceites cítricos como naranja o pomelo cuando quieren un ambiente más ligero. De uso tradicional por su aroma agradable."
             }
         }
     },
     "howToUse": {
-        "title": "Formas Simples de Usar Aceites Esenciales",
-        "subtitle": "Métodos fáciles para máximo beneficio",
+        "title": "Formas sencillas de disfrutar los aceites esenciales",
+        "subtitle": "Ideas aromáticas y contacto diluido con la piel — no para tragar",
         "methods": {
             "diffusion": {
                 "title": "Difusión",
-                "description": "Añade 3-5 gotas a tu difusor para beneficios en toda la habitación. Perfecto para crear atmósfera y disfrutar de aromaterapia en tu espacio."
+                "description": "Añade 3–5 gotas a un difusor para aromatizar una habitación. Una forma sencilla de disfrutar la aromaterapia en un espacio."
             },
             "topical": {
                 "title": "Aplicación Tópica",
-                "description": "Diluye con aceite portador y aplica en puntos de pulso, sienes o áreas afectadas. Siempre realiza primero una prueba de parche."
+                "description": "Diluye con un aceite portador y aplica en los puntos de pulso o las sienes. Haz siempre primero una prueba de parche."
             },
             "inhalation": {
                 "title": "Inhalación",
-                "description": "Respira directamente del frasco, usa un difusor o añade a un tazón de agua caliente para inhalación de vapor."
+                "description": "Huele el aceite desde el frasco o usa un difusor. Para el vapor, añade unas gotas a un cuenco de agua caliente e inhala el vapor con cuidado. No tragues el agua ni el aceite."
             },
             "bath": {
                 "title": "Baño",
-                "description": "Añade 5-10 gotas a un baño tibio para relajación. Mezcla con sales de Epsom o aceite portador antes de añadir al agua."
+                "description": "Mezcla 5–10 gotas con un aceite portador o sales de Epsom y añade esa mezcla a un baño caliente."
             }
         }
     },
@@ -114,23 +114,23 @@
         "questions": [
             {
                 "question": "¿Qué son los aceites esenciales y cómo funcionan?",
-                "answer": "Los aceites esenciales son extractos de plantas concentrados que capturan el aroma natural y las propiedades beneficiosas de las plantas. Funcionan a través de aromaterapia (inhalación) o aplicación tópica, interactuando con los sistemas de tu cuerpo para promover el bienestar. Cada aceite contiene compuestos únicos que pueden apoyar la salud física y emocional."
+                "answer": "Los aceites esenciales son extractos concentrados de plantas que llevan el aroma de una planta. Se usan en aromaterapia, disfrutando el aroma o diluyéndolos antes de que toquen la piel. Esta aplicación explica usos tradicionales y notas de seguridad. No presenta los aceites como un medicamento."
             },
             {
-                "question": "¿Es seguro usar aceites esenciales internamente?",
-                "answer": "El uso interno de aceites esenciales solo debe hacerse bajo la guía de un profesional de salud calificado o aromaterapeuta certificado. Aunque algunos aceites son generalmente reconocidos como seguros para uso interno en pequeñas cantidades, otros pueden ser tóxicos. Nuestra aplicación proporciona información de seguridad para cada aceite, pero siempre consulta a un profesional antes del uso interno."
+                "question": "¿Esta aplicación recomienda tragar aceites esenciales?",
+                "answer": "No. Esta aplicación no recomienda tragar aceites esenciales ni añadirlos a la comida o la bebida. Algunos aceites son tóxicos si se tragan. Las preguntas sobre el uso interno corresponden a un profesional sanitario cualificado. Las notas de seguridad de la aplicación son solo educativas."
             },
             {
                 "question": "¿Cómo elijo el aceite esencial correcto para mis necesidades?",
-                "answer": "¡Nuestra aplicación lo hace fácil! Busca entre 650+ condiciones de salud para encontrar aceites recomendados, o explora nuestra base de datos de 150+ aceites esenciales por sus beneficios. Cada perfil de aceite incluye propiedades terapéuticas, consideraciones de seguridad y usos recomendados. Comienza con aceites populares como lavanda para relajación o menta para energía."
+                "answer": "Consulta las notas de uso tradicional o la biblioteca de 150+ aceites. Cada ficha cubre el uso aromático tradicional, el contacto diluido con la piel y las notas de seguridad. Muchas personas empiezan con lavanda para un aroma calmo o menta para un aroma fresco."
             },
             {
                 "question": "¿Cuál es la diferencia entre aceites puros y sintéticos?",
-                "answer": "Los aceites esenciales puros son extractos de plantas 100% naturales sin aditivos ni compuestos sintéticos. Los aceites sintéticos son fragancias creadas en laboratorio que pueden oler similar pero carecen de beneficios terapéuticos. Los aceites puros son probados por pureza y potencia, asegurándote obtener todos los beneficios de bienestar. Nuestra aplicación te ayuda a identificar indicadores de calidad para cada aceite."
+                "answer": "Los aceites esenciales puros son extractos de plantas sin fragancia sintética añadida. Las fragancias sintéticas pueden oler parecido, pero no son el mismo extracto vegetal. Esta aplicación es una referencia de uso aromático tradicional. No promete un resultado de salud."
             },
             {
                 "question": "¿Puedo usar aceites esenciales durante el embarazo?",
-                "answer": "Algunos aceites esenciales deben evitarse durante el embarazo, especialmente en el primer trimestre. Las opciones seguras típicamente incluyen lavanda, manzanilla e ylang-ylang cuando se diluyen correctamente. Siempre consulta a tu proveedor de salud antes de usar aceites esenciales durante el embarazo. Nuestra aplicación ahora incluye una sección de Embarazo dedicada con notas de seguridad por trimestre, orientación de dosificación y aceites a evitar."
+                "answer": "Algunos aceites esenciales es mejor evitarlos durante el embarazo, sobre todo en el primer trimestre. La sección de embarazo es una referencia de seguridad, con notas de dilución y aceites que muchas personas evitan. No es consejo médico. Consulte a un profesional sanitario antes de usar cualquier aceite esencial durante el embarazo."
             },
             {
                 "question": "¿Cómo debo almacenar mis aceites esenciales?",
@@ -142,15 +142,15 @@
             },
             {
                 "question": "¿Pueden los niños usar aceites esenciales de forma segura?",
-                "answer": "Sí, pero con precaución extra. La piel de los niños es más sensible, así que siempre usa proporciones de dilución más altas (1 gota por cucharada de aceite portador para mayores de 2 años). Algunos aceites como eucalipto y menta deben evitarse para niños pequeños. Nuestra aplicación ahora incluye una sección de Niños dedicada con orientación de dosificación por edad y pautas de seguridad para cada aceite esencial."
+                "answer": "La piel de los niños es más sensible, y algunos aceites, entre ellos el eucalipto y la menta, suelen evitarse en los niños pequeños. La sección de niños es una referencia educativa de seguridad, con notas por edad. Consulte a un profesional sanitario antes de usar aceites esenciales con niños. Esta aplicación no indica una dosis para un niño."
             },
             {
                 "question": "¿Cuántas gotas de aceite esencial debo usar?",
-                "answer": "Depende del uso: Para difusión, usa 3-5 gotas por 100ml de agua. Para aplicación tópica, usa una dilución del 1-3% (3-6 gotas por cucharadita de aceite portador para adultos). Para baños, usa 5-10 gotas mezcladas con un dispersante como sales de Epsom. Nuestra aplicación proporciona recomendaciones específicas para cada método de aplicación."
+                "answer": "Para un difusor, una nota educativa habitual es 3–5 gotas en el depósito de agua. Para la piel de un adulto, una nota habitual es una dilución del 1–3 % en un aceite portador. Para un baño, mezcla 5–10 gotas con un aceite portador o sales antes de que toquen el agua. Son notas educativas sobre aroma y piel, no una dosis para una afección."
             },
             {
                 "question": "¿Cuáles son los mejores aceites esenciales para principiantes?",
-                "answer": "Excelentes aceites para empezar incluyen: Lavanda (relajación, sueño), Menta (energía, dolores de cabeza), Limón (ánimo, limpieza), Árbol de té (soporte cutáneo, inmunidad) e Incienso (bienestar general). Estos aceites versátiles tienen múltiples usos y son generalmente seguros cuando se diluyen correctamente. Nuestra aplicación presenta guías y recetas para principiantes."
+                "answer": "Puntos de partida habituales: lavanda para un aroma calmo y rutinas de tarde, menta para un aroma fresco, limón para un aroma brillante y la limpieza del hogar, árbol de té para rutinas de cuidado de la piel después de una prueba de parche, e incienso como aceite aromático clásico. Diluye antes del contacto con la piel. No es una guía de tratamiento."
             },
             {
                 "question": "¿Cuánto duran los aceites esenciales?",
@@ -158,33 +158,33 @@
             },
             {
                 "question": "¿Puedo mezclar diferentes aceites esenciales juntos?",
-                "answer": "¡Absolutamente! Mezclar aceites puede crear efectos sinérgicos y aromas personalizados. Nuestra aplicación incluye más de 590 mezclas para difusor creadas por expertos y te permite crear y guardar tus propias combinaciones. Comienza con mezclas simples de 2-3 aceites y sigue nuestras directrices para resultados equilibrados y efectivos."
+                "answer": "Sí. Mezclar crea un aroma propio. La aplicación incluye 590+ recetas para difusor y te permite guardar las tuyas. Empieza con dos o tres aceites."
             },
             {
                 "question": "¿Cuál es la diferencia entre difusión y aplicación tópica?",
-                "answer": "La difusión libera moléculas de aceite en el aire para inhalación, afectando el estado de ánimo y el sistema respiratorio. Es excelente para atmósfera y purificación del aire. La aplicación tópica implica aplicar aceites diluidos en la piel para beneficios específicos. Ambos métodos tienen ventajas únicas, y nuestra aplicación proporciona orientación detallada para cada enfoque."
+                "answer": "La difusión lleva el aroma al aire. Muchas personas la usan para el ambiente de una habitación. El uso en la piel significa un aceite diluido: hace falta un aceite portador y una prueba de parche. La aplicación explica ambos como notas educativas. No recomienda tragar los aceites."
             },
             {
-                "question": "¿Sus recomendaciones se basan en investigación científica?",
-                "answer": "Nuestra base de datos incluye información de investigación revisada por pares, uso tradicional y prácticas de aromaterapia certificadas. Aunque los aceites esenciales ofrecen soporte de bienestar, nuestro contenido es solo informativo y no está destinado a diagnosticar, tratar o curar ninguna condición. Siempre consulta a profesionales de salud para preocupaciones médicas."
+                "question": "¿De dónde salen las notas de la aplicación?",
+                "answer": "Las fichas se basan en bibliografía de aromaterapia y en el uso tradicional. Son solo información educativa. Esta aplicación no diagnostica, trata, cura ni previene ninguna enfermedad. Hable con un profesional sanitario sobre las cuestiones médicas."
             },
             {
                 "question": "¿Cómo puede ayudarme la aplicación de Aceites Esenciales?",
-                "answer": "¡Nuestra aplicación es tu compañero completo de bienestar! Accede a 650+ condiciones de salud con aceites recomendados, explora 150+ perfiles de aceites esenciales, descubre 590+ mezclas para difusor, aprovecha guías de seguridad dedicadas para embarazo, niños y acompañamiento oncológico, rastrea tu inventario, recibe consejos de bienestar diarios y guarda tus recetas favoritas. Descarga gratis en iOS y Android para comenzar tu camino de bienestar natural hoy."
+                "answer": "La aplicación es una referencia educativa de aromaterapia. Consulta notas de uso tradicional, 150+ fichas de aceites y 590+ recetas para difusor. Lee notas de seguridad para el embarazo y los niños, lleva el registro de los aceites que tienes y guarda recetas. Gratis en iOS y Android."
             }
         ]
     },
     "testimonials": {
         "title": "Amada por Miles",
-        "subtitle": "Únete a nuestra comunidad de entusiastas del bienestar",
+        "subtitle": "Personas que mezclan y aprenden aromaterapia",
         "quotes": [
             {
-                "text": "¡Esta aplicación ha transformado mi rutina de bienestar! Los protocolos de salud son precisos, y rastrear mi inventario de aceites me ahorra mucho tiempo. Altamente recomendada para cualquiera que tome en serio la salud natural.",
+                "text": "La biblioteca de aceites y las notas de seguridad son claras, y llevar mi inventario me ahorra tiempo. La recomiendo a quien esté aprendiendo aromaterapia.",
                 "author": "Sarah Johnson",
                 "handle": "@sarahwellness"
             },
             {
-                "text": "Como principiante, la incorporación guiada y las recetas de expertos hicieron que crear mezclas para difusor fuera fácil y divertido. La función de búsqueda de la aplicación me ayuda a encontrar rápidamente aceites para necesidades específicas.",
+                "text": "Como principiante, las recetas hicieron que mezclar para el difusor fuera fácil y entretenido. La búsqueda me ayuda a encontrar rápido un aceite o una receta.",
                 "author": "Lisa Chen",
                 "handle": "@lisaromatherapy"
             },
@@ -194,15 +194,15 @@
                 "handle": "@emilyoils"
             },
             {
-                "text": "Las 650+ condiciones de salud y protocolos son un cambio de juego. Ahora puedo encontrar soluciones naturales para problemas comunes con orientación investigada médicamente. ¡Perfecto para mis necesidades diarias de bienestar!",
+                "text": "La biblioteca de usos tradicionales es fácil de consultar, y las notas de seguridad me recuerdan que revise antes de difundir o diluir. Se ha convertido en mi referencia diaria de aromaterapia.",
                 "author": "Anna Rivera",
-                "handle": "@annanaturalhealth"
+                "handle": "@annarecipes"
             }
         ]
     },
     "download": {
-        "title": "Comienza tu Camino de Bienestar Hoy",
-        "subtitle": "Descarga ahora y obtén acceso instantáneo a 650+ condiciones de salud, 150+ aceites y secciones dedicadas Embarazo, Niños y Cáncer",
+        "title": "Empieza a explorar hoy",
+        "subtitle": "Descarga la referencia educativa: 150+ aceites, 590+ recetas para difusor y notas de seguridad para el embarazo y los niños. Valoración 4,9.",
         "button": "Descargar Gratis en App Store",
         "buttonMobile": "Descargar Gratis<br>en App Store",
         "appStoreAlt": "Descargar en App Store",
@@ -217,20 +217,20 @@
         "emailTitle": "Compartir por Email"
     },
     "subscribe": {
-        "title": "Recibe Consejos de Bienestar Semanales",
-        "subtitle": "Suscríbete para promociones exclusivas, nuevas recetas de mezclas y consejos de salud expertos entregados en tu bandeja de entrada",
+        "title": "Notas de aromaterapia por correo",
+        "subtitle": "De vez en cuando, recetas, noticias de la aplicación y notas educativas. Sin consejo médico.",
         "privacy": "Respetamos tu privacidad. Cancela la suscripción en cualquier momento."
     },
     "footer": {
         "about": {
             "title": "Sobre Guía de Aceites Esenciales y Recetas.",
-            "description": "Aceites esenciales, aromaterapia y recetas para difusor - todo en una aplicación inteligente que hace el bienestar simple y efectivo. Conocimiento experto, herramientas inteligentes y consejos prácticos para tu camino de bienestar natural."
+            "description": "Aceites esenciales, recetas para difusor y notas de seguridad en una sola aplicación — una referencia educativa de aromaterapia para mezclar y aprender."
         },
         "siteLinks": {
             "title": "Enlaces del sitio.",
             "home": "Inicio",
             "benefits": "Beneficios",
-            "health": "Salud",
+            "health": "Ideas",
             "howToUse": "Cómo Usar",
             "faq": "FAQ",
             "download": "Descargar",
@@ -244,7 +244,8 @@
         },
         "copyright": "© Copyright Guía de Aceites Esenciales y Recetas",
         "designBy": "Diseño por styleshout",
-        "disclaimer1": "Solo para fines informativos. No está destinado para diagnóstico, tratamiento, cura o prevención médica. Declaraciones no evaluadas por la Food and Drug Administration.",
+        "banner": "Información educativa únicamente, no es consejo médico. Esta aplicación no diagnostica, trata, cura ni previene ninguna enfermedad. Consulte a un profesional sanitario antes de usar aceites esenciales, especialmente durante el embarazo, con niños, mascotas o si tiene una afección médica.",
+        "disclaimer1": "Información educativa únicamente, no es consejo médico. Esta aplicación no diagnostica, trata, cura ni previene ninguna enfermedad. Consulte a un profesional sanitario antes de usar aceites esenciales, especialmente durante el embarazo, con niños, mascotas o si tiene una afección médica.",
         "disclaimer2": "Desarrollado independientemente por Appostu SRL. Esta aplicación contiene contenido original y no está afiliada, respaldada ni patrocinada por ninguna empresa o marca de aceites esenciales.",
         "backToTop": "Volver arriba"
     },

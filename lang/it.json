@@ -1,110 +1,110 @@
 {
     "meta": {
-        "title": "Guida agli Oli Essenziali e Ricette - Il Tuo Compagno Completo per il Benessere Naturale",
-        "description": "Scopri 650+ condizioni di salute, 150+ oli essenziali e 590+ miscele per diffusore — ora con sezioni dedicate Gravidanza, Bambini e Cancro. La tua guida completa per il benessere naturale con protocolli esperti e monitoraggio intelligente. Scarica ora!",
-        "ogTitle": "Guida agli Oli Essenziali e Ricette - Il Tuo Compagno Completo per il Benessere Naturale",
-        "ogDescription": "650+ condizioni di salute · 150+ oli · 590+ miscele · novità: sezioni Gravidanza, Bambini e Cancro. L'app di aromaterapia definitiva per il benessere naturale. Scarica gratis!",
-        "twitterTitle": "App Guida Oli Essenziali e Ricette",
-        "twitterDescription": "650+ condizioni di salute · 150+ oli · 590+ miscele · novità: sezioni Gravidanza, Bambini e Cancro. Il tuo compagno completo per il benessere naturale."
+        "title": "Guida agli Oli Essenziali e Ricette – Riferimento di aromaterapia e ricette",
+        "description": "Esplora 150+ oli essenziali, 590+ ricette per diffusore e note di sicurezza per gravidanza e bambini. Un riferimento educativo di aromaterapia, con miscele e una lista della spesa.",
+        "ogTitle": "Guida agli Oli Essenziali e Ricette – Riferimento di aromaterapia e ricette",
+        "ogDescription": "150+ oli · 590+ ricette per diffusore · note di sicurezza per gravidanza e bambini. Un riferimento educativo di aromaterapia. Valutazione 4,9.",
+        "twitterTitle": "Guida agli Oli Essenziali e Ricette",
+        "twitterDescription": "150+ oli, 590+ ricette per diffusore e note di sicurezza. Un riferimento educativo di aromaterapia. Valutazione 4,9."
     },
     "nav": {
         "home": "Home",
         "benefits": "Vantaggi",
-        "health": "Salute",
+        "health": "Idee",
         "howToUse": "Come Usare",
         "faq": "FAQ",
         "download": "Scarica",
         "getTheApp": "Ottieni l'App"
     },
     "hero": {
-        "headline": "La Tua Guida Completa al Benessere Naturale",
-        "subheadline": "Scopri 650+ condizioni di salute, 150+ oli essenziali e sezioni dedicate Gravidanza, Bambini e Cancro - tutto in un'app splendidamente progettata. Trasforma il tuo percorso di benessere oggi.",
+        "headline": "Il tuo riferimento di aromaterapia e le tue ricette",
+        "subheadline": "Esplora 150+ oli essenziali, 590+ ricette per diffusore e note di sicurezza per gravidanza e bambini — una guida pratica per miscelare, imparare e profumare la giornata.",
         "downloadAppStore": "Scarica Gratis sull'App Store",
         "downloadAppStoreMobile": "Scarica Gratis<br>sull'App Store",
-        "subscribeTips": "Iscriviti per Consigli Benessere",
-        "subscribeTipsMobile": "Iscriviti per Consigli<br>Benessere"
+        "subscribeTips": "Ricevi note di aromaterapia",
+        "subscribeTipsMobile": "Ricevi note di<br>aromaterapia"
     },
     "benefits": {
         "section1": {
-            "title": "Trova Soluzioni Naturali per 650+ Condizioni di Salute",
-            "description": "Da raffreddori e insonnia ad ansia e problemi digestivi - ora con guide di sicurezza dedicate a gravidanza, bambini piccoli e percorso oncologico - scopri protocolli ricercati medicalmente che ti aiutano ad affrontare naturalmente il benessere in ogni fase della vita. Ogni condizione include metodi di applicazione, note di sicurezza e raccomandazioni esperte.",
-            "highlight": "Smetti di indovinare. Inizia a guarire con fiducia."
+            "title": "Una biblioteca di usi tradizionali",
+            "description": "Sfoglia note di aromaterapia tradizionale su routine quotidiane, riposo e l'atmosfera di una stanza, oltre a note di sicurezza per gravidanza e bambini. Ogni scheda è un riferimento educativo: come le persone hanno usato un olio nel diffusore o, diluito, sulla pelle, e cosa evitare. Non è un piano di trattamento.",
+            "highlight": "Scopri gli usi tradizionali. Leggi prima le note di sicurezza."
         },
         "kidsPregnancy": {
-            "title": "Guide Delicate per Bambini e Gravidanza",
-            "description": "Sezioni dedicate a neonati e bambini, e a gravidanza, travaglio e parto - con indicazioni su diluizione e dosaggio in base all'età e al trimestre. Dalla cura della pelle e dal mal di pancia alle notti agitate e alla nausea mattutina, ogni protocollo include note di sicurezza chiare su cosa usare, come diluire e quali oli evitare.",
-            "highlight": "Sicurezza prima di tutto, per la tua famiglia che cresce."
+            "title": "Note di sicurezza per bambini e gravidanza",
+            "description": "Note educative per neonati, bambini e la gravidanza, con idee di diluizione per età e trimestre e oli che molte persone preferiscono evitare. Parlate con un professionista sanitario prima di usare oli essenziali con i bambini o in gravidanza. È un riferimento, non un piano di assistenza.",
+            "highlight": "Note di sicurezza per la famiglia — non un consiglio medico."
         },
         "section2": {
-            "title": "Conoscenze Esperte a Portata di Mano",
-            "description": "Accedi a profili dettagliati di 150+ oli essenziali. Scopri i benefici terapeutici, le considerazioni sulla sicurezza e i metodi di applicazione. Che tu sia un principiante o un appassionato esperto, trova tutto ciò di cui hai bisogno per usare gli oli in modo sicuro ed efficace.",
-            "highlight": "La tua enciclopedia tascabile di aromaterapia."
+            "title": "Schede degli oli in tasca",
+            "description": "Leggi le schede di 150+ oli essenziali. Vedi l'uso tradizionale di ogni olio, con note di sicurezza per il diffusore e per il contatto diluito con la pelle. Utile se inizi ora o se misceli già.",
+            "highlight": "Il tuo riferimento tascabile di aromaterapia."
         },
         "section3": {
             "title": "Non Rimanere Mai Senza i Tuoi Preferiti",
             "description": "Tieni traccia della tua collezione personale di oli e scopri subito quali ricette per diffusore puoi preparare con gli oli che hai già. Gestisci una lista della spesa con lo storico degli acquisti e ricevi suggerimenti intelligenti per il rifornimento, così saprai sempre cosa comprare dopo.",
-            "highlight": "Benessere senza preoccupazioni."
+            "highlight": "La tua collezione, pronta quando misceli."
         },
         "section4": {
-            "title": "Crea Atmosfere Perfette",
-            "description": "Accedi a oltre 590 miscele per diffusore create da esperti per concentrazione, calma, energia, sonno e umore. Salva i tuoi preferiti, crea miscele personalizzate usando il tuo inventario e trasforma qualsiasi spazio con il potere dell'aromaterapia.",
-            "highlight": "La miscela giusta per ogni momento."
+            "title": "Scegli il profumo di una stanza",
+            "description": "Apri 590+ ricette per diffusore che molte persone usano per una stanza più luminosa, una sensazione di calma o una sera tranquilla. Salva le preferite e crea le tue miscele con gli oli che hai già.",
+            "highlight": "Una miscela per il momento."
         },
         "section5": {
-            "title": "Guidanza Giornaliera per il Tuo Percorso Benessere",
-            "description": "Ricevi spotlights giornalieri personalizzati sugli oli, consigli di benessere e raccomandazioni d'uso. Scopri nuovi modi per incorporare gli oli essenziali nella tua routine ed esplora benefici di cui non sapevi l'esistenza.",
-            "highlight": "Fai crescere le tue conoscenze ogni giorno."
+            "title": "Un olio da esplorare ogni giorno",
+            "description": "Ricevi ogni giorno un olio in evidenza e note pratiche sull'uso aromatico tradizionale. Scopri come molte persone portano gli oli essenziali nelle routine di tutti i giorni — per imparare, non come una promessa di risultati.",
+            "highlight": "Impara qualcosa in più ogni giorno."
         }
     },
     "healthBenefits": {
-        "title": "Trasforma la Tua Salute Naturalmente",
-        "subtitle": "Scopri come gli oli essenziali possono supportare il tuo percorso di benessere",
+        "title": "Idee aromatiche per il quotidiano",
+        "subtitle": "Usi tradizionali che molte persone esplorano. Informazione educativa, non un consiglio medico.",
         "cards": {
             "sleep": {
-                "title": "Sonno Migliore",
-                "description": "Addormentati più velocemente e svegliati riposato con miscele calmanti come lavanda e cedro."
+                "title": "Sere tranquille",
+                "description": "Molte persone diffondono lavanda o cedro la sera. Tradizionalmente usato per accompagnare una sensazione di calma prima di riposare."
             },
             "stress": {
-                "title": "Stress Ridotto",
-                "description": "Trova pace ed equilibrio con oli anti-ansia come bergamotto e ylang-ylang."
+                "title": "Una sensazione di calma",
+                "description": "Molte persone usano bergamotto o ylang ylang quando desiderano un momento più quieto. Questi profumi sono tradizionalmente usati per accompagnare una sensazione di calma."
             },
             "focus": {
-                "title": "Concentrazione Migliorata",
-                "description": "Aumenta concentrazione e produttività naturalmente con menta piperita e limone."
+                "title": "Una stanza più luminosa",
+                "description": "Molte persone diffondono menta piperita o limone quando vogliono un'atmosfera più fresca per leggere o lavorare."
             },
             "immune": {
-                "title": "Supporto Immunitario",
-                "description": "Rafforza le difese naturali del tuo corpo con tea tree ed eucalipto."
+                "title": "Profumi nitidi e freschi",
+                "description": "Molte persone diffondono tea tree o eucalipto per un profumo pulito e fresco in una stanza. Tradizionalmente usato nelle routine aromatiche."
             },
             "pain": {
-                "title": "Sollievo dal Dolore",
-                "description": "Sollieva mal di testa, tensione muscolare e disagio con incenso e camomilla."
+                "title": "Rituali tranquilli",
+                "description": "Molte persone usano incenso o camomilla diluiti sulla pelle come parte di un rituale tranquillo. Segui le note di sicurezza e fai prima un patch test."
             },
             "mood": {
-                "title": "Elevazione dell'Umore",
-                "description": "Solleva il tuo spirito e combatti l'umore basso con oli agrumati come arancia e pompelmo."
+                "title": "Un'atmosfera più leggera",
+                "description": "Molte persone usano oli di agrumi come arancia o pompelmo quando vogliono un'atmosfera più leggera. Tradizionalmente usati per un profumo gradevole."
             }
         }
     },
     "howToUse": {
-        "title": "Modi Semplici per Usare gli Oli Essenziali",
-        "subtitle": "Metodi facili per il massimo beneficio",
+        "title": "Modi semplici per godersi gli oli essenziali",
+        "subtitle": "Idee aromatiche e contatto diluito con la pelle — non da ingerire",
         "methods": {
             "diffusion": {
                 "title": "Diffusione",
-                "description": "Aggiungi 3-5 gocce al tuo diffusore per benefici in tutta la stanza. Perfetto per creare atmosfera e godere dell'aromaterapia nel tuo spazio."
+                "description": "Aggiungi 3–5 gocce a un diffusore per profumare una stanza. Un modo semplice per godersi l'aromaterapia in uno spazio."
             },
             "topical": {
                 "title": "Applicazione Topica",
-                "description": "Diluisci con olio vettore e applica sui punti di polso, tempie o aree interessate. Esegui sempre prima un test cutaneo."
+                "description": "Diluisci con un olio vettore e applica sui punti di pulsazione o sulle tempie. Fai sempre prima un patch test."
             },
             "inhalation": {
                 "title": "Inalazione",
-                "description": "Respira direttamente dalla bottiglia, usa un diffusore o aggiungi a una ciotola di acqua calda per inalazione a vapore."
+                "description": "Annusa l'olio dalla boccetta o usa un diffusore. Per il vapore, aggiungi qualche goccia a una ciotola di acqua calda e inala il vapore con attenzione. Non ingerire l'acqua né l'olio."
             },
             "bath": {
                 "title": "Bagno",
-                "description": "Aggiungi 5-10 gocce a un bagno caldo per il rilassamento. Mescola con sali di Epsom o olio vettore prima di aggiungere all'acqua."
+                "description": "Mescola 5–10 gocce con un olio vettore o sali di Epsom, poi aggiungi il miscuglio a un bagno caldo."
             }
         }
     },
@@ -114,23 +114,23 @@
         "questions": [
             {
                 "question": "Cosa sono gli oli essenziali e come funzionano?",
-                "answer": "Gli oli essenziali sono estratti di piante concentrati che catturano il profumo naturale e le proprietà benefiche delle piante. Funzionano attraverso l'aromaterapia (inalazione) o l'applicazione topica, interagendo con i sistemi del tuo corpo per promuovere il benessere. Ogni olio contiene composti unici che possono supportare la salute fisica ed emotiva."
+                "answer": "Gli oli essenziali sono estratti concentrati di piante che portano il profumo di una pianta. Si usano in aromaterapia, godendo il profumo o diluendoli prima che tocchino la pelle. Questa app spiega usi tradizionali e note di sicurezza. Non descrive gli oli come un medicinale."
             },
             {
-                "question": "Gli oli essenziali sono sicuri da usare internamente?",
-                "answer": "L'uso interno degli oli essenziali dovrebbe essere fatto solo sotto la guida di un professionista sanitario qualificato o un aromaterapeuta certificato. Mentre alcuni oli sono generalmente riconosciuti come sicuri per l'uso interno in piccole quantità, altri possono essere tossici. La nostra app fornisce informazioni sulla sicurezza per ogni olio, ma consulta sempre un professionista prima dell'uso interno."
+                "question": "Questa app consiglia di ingerire gli oli essenziali?",
+                "answer": "No. Questa app non consiglia di ingerire oli essenziali né di aggiungerli a cibi o bevande. Alcuni oli sono tossici se ingeriti. Le domande sull'uso interno spettano a un professionista sanitario qualificato. Le note di sicurezza nell'app sono solo educative."
             },
             {
                 "question": "Come scelgo l'olio essenziale giusto per le mie esigenze?",
-                "answer": "La nostra app rende tutto facile! Cerca tra 650+ condizioni di salute per trovare gli oli raccomandati, o sfoglia il nostro database di 150+ oli essenziali per i loro benefici. Ogni profilo di olio include proprietà terapeutiche, considerazioni sulla sicurezza e usi raccomandati. Inizia con oli popolari come lavanda per il rilassamento o menta piperita per l'energia."
+                "answer": "Sfoglia le note sull'uso tradizionale o la biblioteca di 150+ oli. Ogni scheda copre l'uso aromatico tradizionale, il contatto diluito con la pelle e le note di sicurezza. Molte persone iniziano con la lavanda per un profumo calmo o la menta piperita per un profumo fresco."
             },
             {
                 "question": "Qual è la differenza tra oli puri e sintetici?",
-                "answer": "Gli oli essenziali puri sono estratti di piante al 100% naturali senza additivi o composti sintetici. Gli oli sintetici sono fragranze create in laboratorio che possono avere un odore simile ma mancano di benefici terapeutici. Gli oli puri sono testati per purezza e potenza, assicurandoti di ottenere tutti i benefici per il benessere. La nostra app ti aiuta a identificare gli indicatori di qualità per ogni olio."
+                "answer": "Gli oli essenziali puri sono estratti di piante senza fragranza sintetica aggiunta. Le fragranze sintetiche possono avere un odore simile, ma non sono lo stesso estratto vegetale. Questa app è un riferimento per l'uso aromatico tradizionale. Non promette un risultato di salute."
             },
             {
                 "question": "Posso usare gli oli essenziali durante la gravidanza?",
-                "answer": "Alcuni oli essenziali dovrebbero essere evitati durante la gravidanza, specialmente nel primo trimestre. Le opzioni sicure tipicamente includono lavanda, camomilla e ylang-ylang quando correttamente diluiti. Consulta sempre il tuo operatore sanitario prima di usare oli essenziali durante la gravidanza. La nostra app include ora una sezione Gravidanza dedicata con note di sicurezza per trimestre, indicazioni sui dosaggi e oli da evitare."
+                "answer": "Alcuni oli essenziali è meglio evitarli in gravidanza, soprattutto nel primo trimestre. La sezione gravidanza è un riferimento di sicurezza, con note di diluizione e oli che molte persone evitano. Non è un consiglio medico. Parlate con un professionista sanitario prima di usare qualsiasi olio essenziale in gravidanza."
             },
             {
                 "question": "Come dovrei conservare i miei oli essenziali?",
@@ -142,15 +142,15 @@
             },
             {
                 "question": "I bambini possono usare gli oli essenziali in sicurezza?",
-                "answer": "Sì, ma con cautela extra. La pelle dei bambini è più sensibile, quindi usa sempre rapporti di diluizione più alti (1 goccia per cucchiaio di olio vettore per età 2+). Alcuni oli come eucalipto e menta piperita dovrebbero essere evitati per i bambini piccoli. La nostra app include ora una sezione Bambini dedicata con indicazioni sui dosaggi per età e linee guida di sicurezza per ogni olio essenziale."
+                "answer": "La pelle dei bambini è più sensibile e alcuni oli, tra cui eucalipto e menta piperita, spesso si evitano nei bambini piccoli. La sezione bambini è un riferimento educativo di sicurezza, con note per età. Parlate con un professionista sanitario prima di usare oli essenziali con i bambini. Questa app non indica una dose per un bambino."
             },
             {
                 "question": "Quante gocce di olio essenziale dovrei usare?",
-                "answer": "Dipende dall'uso: Per la diffusione, usa 3-5 gocce per 100ml di acqua. Per l'applicazione topica, usa una diluizione 1-3% (3-6 gocce per cucchiaino di olio vettore per adulti). Per i bagni, usa 5-10 gocce mescolate con un disperdente come sali di Epsom. La nostra app fornisce raccomandazioni specifiche per ogni metodo di applicazione."
+                "answer": "Per un diffusore, una nota educativa comune è 3–5 gocce nel serbatoio d'acqua. Per la pelle di un adulto, una nota comune è una diluizione dell'1–3% in un olio vettore. Per un bagno, mescola 5–10 gocce con un olio vettore o dei sali prima che tocchino l'acqua. Sono note educative su profumo e pelle, non una dose per una condizione medica."
             },
             {
                 "question": "Quali sono i migliori oli essenziali per i principianti?",
-                "answer": "Ottimi oli per iniziare includono: Lavanda (rilassamento, sonno), Menta piperita (energia, mal di testa), Limone (umore, pulizia), Tea tree (supporto pelle, immunità) e Incenso (benessere generale). Questi oli versatili hanno molteplici usi e sono generalmente sicuri quando correttamente diluiti. La nostra app presenta guide e ricette adatte ai principianti."
+                "answer": "Punti di partenza comuni: lavanda per un profumo calmo e le routine della sera, menta piperita per un profumo fresco, limone per un profumo brillante e le pulizie di casa, tea tree per routine sulla pelle dopo un patch test, e incenso come olio aromatico classico. Diluisci prima del contatto con la pelle. Non è una guida di trattamento."
             },
             {
                 "question": "Quanto durano gli oli essenziali?",
@@ -158,33 +158,33 @@
             },
             {
                 "question": "Posso mescolare diversi oli essenziali insieme?",
-                "answer": "Assolutamente! Mescolare oli può creare effetti sinergici e aromi personalizzati. La nostra app include oltre 590 miscele per diffusore create da esperti e ti permette di creare e salvare le tue combinazioni. Inizia con semplici miscele di 2-3 oli e segui le nostre linee guida per risultati equilibrati ed efficaci."
+                "answer": "Sì. Miscelare crea un profumo personale. L'app include 590+ ricette per diffusore e ti permette di salvare le tue. Inizia con due o tre oli."
             },
             {
                 "question": "Qual è la differenza tra diffusione e applicazione topica?",
-                "answer": "La diffusione rilascia molecole di olio nell'aria per inalazione, influenzando umore e sistema respiratorio. È ottima per atmosfera e purificazione dell'aria. L'applicazione topica comporta l'applicazione di oli diluiti sulla pelle per benefici mirati. Entrambi i metodi hanno vantaggi unici, e la nostra app fornisce indicazioni dettagliate per ogni approccio."
+                "answer": "La diffusione manda il profumo nell'aria. Molte persone la usano per l'atmosfera di una stanza. L'uso sulla pelle significa un olio diluito: servono un olio vettore e un patch test. L'app spiega entrambi come note educative. Non consiglia di ingerire gli oli."
             },
             {
-                "question": "Le vostre raccomandazioni si basano su ricerca scientifica?",
-                "answer": "Il nostro database include informazioni da ricerca peer-reviewed, uso tradizionale e pratiche di aromaterapia certificate. Mentre gli oli essenziali offrono supporto al benessere, i nostri contenuti sono solo a scopo informativo e non intesi a diagnosticare, trattare o curare alcuna condizione. Consulta sempre professionisti sanitari per preoccupazioni mediche."
+                "question": "Da dove arrivano le note nell'app?",
+                "answer": "Le schede si basano su letteratura di aromaterapia e sull'uso tradizionale. Sono solo informazioni educative. Questa app non diagnostica, non tratta, non cura e non previene alcuna malattia. Parlate con un professionista sanitario per le questioni mediche."
             },
             {
                 "question": "Come può aiutarmi l'app Oli Essenziali?",
-                "answer": "La nostra app è il tuo compagno completo di benessere! Accedi a 650+ condizioni di salute con oli raccomandati, esplora 150+ profili di oli essenziali, scopri 590+ miscele per diffusore, usufruisci di guide di sicurezza dedicate a gravidanza, bambini e percorso oncologico, traccia il tuo inventario, ricevi consigli di benessere giornalieri e salva le tue ricette preferite. Scarica gratis su iOS e Android per iniziare il tuo percorso di benessere naturale oggi."
+                "answer": "L'app è un riferimento educativo di aromaterapia. Sfoglia note sull'uso tradizionale, 150+ schede di oli e 590+ ricette per diffusore. Leggi le note di sicurezza per gravidanza e bambini, tieni traccia degli oli che possiedi e salva le ricette. Gratis su iOS e Android."
             }
         ]
     },
     "testimonials": {
         "title": "Amata da Migliaia",
-        "subtitle": "Unisciti alla nostra comunità di appassionati di benessere",
+        "subtitle": "Persone che miscelano e imparano l'aromaterapia",
         "quotes": [
             {
-                "text": "Questa app ha trasformato la mia routine di benessere! I protocolli di salute sono precisi, e tracciare il mio inventario di oli mi fa risparmiare molto tempo. Altamente raccomandata per chi prende sul serio la salute naturale.",
+                "text": "La biblioteca di oli e le note di sicurezza sono chiare, e tenere traccia dell'inventario mi fa risparmiare tempo. La consiglio a chi sta imparando l'aromaterapia.",
                 "author": "Sarah Johnson",
                 "handle": "@sarahwellness"
             },
             {
-                "text": "Come principiante, l'onboarding guidato e le ricette esperte hanno reso facile e divertente creare miscele per diffusore. La funzione di ricerca dell'app mi aiuta a trovare rapidamente oli per esigenze specifiche.",
+                "text": "Da principiante, le ricette hanno reso semplice e piacevole preparare miscele per il diffusore. La ricerca mi aiuta a trovare in fretta un olio o una ricetta.",
                 "author": "Lisa Chen",
                 "handle": "@lisaromatherapy"
             },
@@ -194,15 +194,15 @@
                 "handle": "@emilyoils"
             },
             {
-                "text": "Le 650+ condizioni di salute e i protocolli sono un game-changer. Ora posso trovare soluzioni naturali per problemi comuni con guida ricercata medicalmente. Perfetto per le mie esigenze quotidiane di benessere!",
+                "text": "La biblioteca degli usi tradizionali è facile da consultare e le note di sicurezza mi ricordano di controllare prima di diffondere o diluire. È diventata il mio riferimento quotidiano di aromaterapia.",
                 "author": "Anna Rivera",
-                "handle": "@annanaturalhealth"
+                "handle": "@annarecipes"
             }
         ]
     },
     "download": {
-        "title": "Inizia il Tuo Percorso Benessere Oggi",
-        "subtitle": "Scarica ora e ottieni accesso immediato a 650+ condizioni di salute, 150+ oli e sezioni dedicate Gravidanza, Bambini e Cancro",
+        "title": "Inizia a esplorare oggi",
+        "subtitle": "Scarica il riferimento educativo: 150+ oli, 590+ ricette per diffusore e note di sicurezza per gravidanza e bambini. Valutazione 4,9.",
         "button": "Scarica Gratis sull'App Store",
         "buttonMobile": "Scarica Gratis<br>sull'App Store",
         "appStoreAlt": "Scarica sull'App Store",
@@ -217,20 +217,20 @@
         "emailTitle": "Condividi via Email"
     },
     "subscribe": {
-        "title": "Ricevi Consigli Benessere Settimanali",
-        "subtitle": "Iscriviti per promozioni esclusive, nuove ricette di miscele e consigli salute esperti consegnati nella tua casella email",
+        "title": "Note di aromaterapia via e-mail",
+        "subtitle": "Ogni tanto, ricette, novità sull'app e note educative. Nessun consiglio medico.",
         "privacy": "Rispettiamo la tua privacy. Cancella l'iscrizione in qualsiasi momento."
     },
     "footer": {
         "about": {
             "title": "Informazioni su Guida Oli Essenziali e Ricette.",
-            "description": "Oli essenziali, aromaterapia e ricette per diffusore - tutto in un'app intelligente che rende il benessere semplice ed efficace. Competenze esperte, strumenti intelligenti e consigli pratici per il tuo percorso di benessere naturale."
+            "description": "Oli essenziali, ricette per diffusore e note di sicurezza in un'unica app — un riferimento educativo di aromaterapia per miscelare e imparare."
         },
         "siteLinks": {
             "title": "Link del sito.",
             "home": "Home",
             "benefits": "Vantaggi",
-            "health": "Salute",
+            "health": "Idee",
             "howToUse": "Come Usare",
             "faq": "FAQ",
             "download": "Scarica",
@@ -244,7 +244,8 @@
         },
         "copyright": "© Copyright Guida Oli Essenziali e Ricette",
         "designBy": "Design di styleshout",
-        "disclaimer1": "Solo a scopo informativo. Non inteso per diagnosi, trattamento, cura o prevenzione medica. Dichiarazioni non valutate dalla Food and Drug Administration.",
+        "banner": "Solo informazioni educative, non un consiglio medico. Questa app non diagnostica, non tratta, non cura e non previene alcuna malattia. Parlate con un professionista sanitario prima di usare gli oli essenziali, soprattutto in gravidanza, con bambini, animali domestici o se avete una condizione medica.",
+        "disclaimer1": "Solo informazioni educative, non un consiglio medico. Questa app non diagnostica, non tratta, non cura e non previene alcuna malattia. Parlate con un professionista sanitario prima di usare gli oli essenziali, soprattutto in gravidanza, con bambini, animali domestici o se avete una condizione medica.",
         "disclaimer2": "Sviluppato indipendentemente da Appostu SRL. Questa app contiene contenuti originali e non è affiliata, approvata o sponsorizzata da alcuna azienda o marchio di oli essenziali.",
         "backToTop": "Torna su"
     },

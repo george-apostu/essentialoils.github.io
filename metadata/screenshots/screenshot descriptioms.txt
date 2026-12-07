@@ -1,8 +1,77 @@
-1. Promotional graphic titled "Your Complete Essential Oils Guide" with a grid of essential oil bottles.
-2. App screenshot of health conditions section with 400+ entries (e.g., Anxiety, Cold, Insomnia); categorized browsing and application methods.
-3. App screenshot promoting step-by-step protocols for conditions like stress; displays medically researched guides with topical, inhalation, oral, and dietary uses plus recommended oils.
-4. App screenshot of "My Oils" dashboard tracking inventory (25 items), shopping list (14), favorites (8), blends (6), notes (4), conditions (3); includes recently viewed like Tea Tree and Stress.
-5. Promotional screenshot for 100+ blends supporting sleep, focus, energy, calm; shows Winter Respite blend composition with Wild Orange, Cedarwood, Cassia.
-6. Promotional screenshot of essential oils app highlighting 140+ oil profiles with in-depth usage and safety guide; shows a calming blend page with benefits for mood balance and cooling sensation.
-7. App screenshot of shopping list feature with oils like Peppermint, Tea Tree, Wild Orange; includes purchased items (a digestive blend, Frankincense) and reminder to avoid duplicates.
-8. App home screen with Today's Pick (Finding Forgiveness blend) and lists of single oils/proprietary blends.
+Store and homepage screenshot notes. Pixels were not edited. There is no SVG, HTML, or Figma source in this repo for the overlay captions; they are rasterized in the PNG and WebP files.
+
+Kept on the homepage (existing images, milder residual lines called out below):
+- images/screenshots/v4.5.0/04.png — diffuser recipes. Overlay: "For sleep, calm, focus & energy" / "590+ Diffuser Recipes". Used as the hero and in the blends section.
+- images/screenshots/v4.5.0/03.png — My Oils inventory. Overlay is about recipes and tracking. Small card text still says Roman chamomile may "promote youthful-look..." and a tile is labeled "Health Conditions".
+- images/screenshots/v4.5.0/06.png — lavender profile. Overlay: "150+ Oils, Explained" / "In-Depth Usage & Safety Guide". Bullets still say "May promote healthy skin" and "promote calm and relaxed feelings."
+- images/screenshots/v4.5.0/07.png — shopping list. Overlay: "Know What to Buy Next". No disease claim. Used in the download row. Not previously on the homepage body.
+
+Taken off the homepage and out of the public JSON-LD screenshot list. Files remain in the repo until new renders exist:
+- images/screenshots/v4.5.0/01.png and the hero composite images/hero-app-screens-v4.5.0-*.webp
+- images/screenshots/v4.5.0/02.png
+- images/screenshots/v4.5.0/05.png (was only in structured data and in the old showcase)
+- images/screenshots/v4.5.0/08.png
+- images/screenshots/v4.5.0/09.png (dōTERRA wordmark; also the right edge of the old showcase)
+- images/app-showcase-v4.5.0-*.webp and og-preview.jpg (social image now points at 04-1200.webp)
+
+Store frames in metadata/screenshots/ are not linked from the homepage. Do not upload 02, 03, 04, or 06 until the overlays below are replaced.
+
+Replacement overlay text, one frame at a time:
+
+1. metadata/screenshots/01.png and images/screenshots/v4.5.0/09.png — bottle grid.
+   Keep a title such as "Your essential oil recipe library".
+   Remove the dōTERRA wordmark and "Wellness Advocate" line before any public reuse.
+
+2. metadata/screenshots/02.png — "400+ Health Conditions", Cold, Anxiety, Insomnia, Oral badges.
+   Headline: "A library of traditional uses"
+   Subhead: "Educational notes for the diffuser and diluted skin contact"
+   Remove the Oral badges and the disease names from the marketing frame.
+
+3. metadata/screenshots/03.png — "Medically researched & safe to use", badges "Oral Use", "Retention", "Dietary Supplement".
+   Headline: "How people use the scent"
+   Subhead: "Diffusion, inhalation, and diluted skin application"
+   Delete the Oral Use, Retention, and Dietary Supplement badges. Do not replace them with another ingestion method.
+
+4. metadata/screenshots/04.png — inventory screen with a Flu definition and "rejuvenating effects".
+   Headline: "Track your collection"
+   Subhead: "Shopping list and inventory"
+   Replace the Flu row with an oil or recipe row. Replace "rejuvenating effects" with "Traditionally used for its fresh scent."
+
+5. images/screenshots/v4.5.0/05.png — "Search Any Symptom", Oral badges, Anxiety (including children and pregnancy), Erectile Dysfunction, Heart Palpitations.
+   Headline: "Find an oil or a recipe"
+   Subhead: "Search oils, diffuser recipes, and safety notes"
+   Remove Oral badges. Do not show erectile dysfunction, heart palpitations, or anxiety as problems the app solves.
+
+6. metadata/screenshots/06.png — ClaryCalm mood and wellbeing bullets.
+   Headline: "150+ oil profiles"
+   Subhead: "Traditional use and safety notes"
+   Bullets: "Traditionally used for its scent." / "Many people enjoy it in a diffuser." / "Dilute before skin contact and read the safety notes."
+   Remove the ClaryCalm product name before public reuse.
+
+7. images/screenshots/v4.5.0/01.png — "Gentle Guides for Kids & Pregnancy" over tiles for Coughs, Colds & Ears and Childhood Illnesses.
+   Headline: "Safety notes for children and pregnancy"
+   Subhead: "Dilution ideas by age and trimester — not a care plan"
+   Replace "Coughs, Colds & Ears" and "Childhood Illnesses" with non-disease labels such as "Evening routines" and "Oils many people avoid".
+
+8. images/screenshots/v4.5.0/02.png — "Headaches, sleep, stress, colds & more" / "The Right Oils for 650+ Conditions" over a Morning Sickness protocol.
+   Headline: "Traditional uses, with safety notes"
+   Subhead: "An educational reference — not a treatment plan"
+   Do not show morning sickness, headaches, or colds as conditions the app treats, and do not show step-by-step dosing for a symptom.
+
+9. images/screenshots/v4.5.0/08.png — "May promote healthy skin" and peppermint as a flavour for smoothies and cakes.
+   Lavender card: "Traditionally used for its calm scent."
+   Peppermint card: "A fresh scent many people diffuse."
+   Remove the smoothie and cake wording so the frame does not suggest eating the oil.
+
+10. images/screenshots/v4.5.0/06.png — still on the oil-profile section.
+    Replace "May promote healthy skin" with "Traditionally used for its scent."
+    Replace "promote calm and relaxed feelings" with "Many people diffuse it for a calm atmosphere."
+    Add "Dilute before skin contact. Read the safety notes."
+
+11. images/screenshots/v4.5.0/03.png — still on the inventory section.
+    Card line: "A floral scent many people use in skin-care routines. Patch-test first."
+    The "Health Conditions" tile is in-app UI. Renaming it belongs to the separate catalog decision, not this website change.
+
+12. images/hero-app-screens-v4.5.0-*.webp, images/app-showcase-v4.5.0-*.webp, and og-preview.jpg
+    Rebuild only from frames 03, 04, and 07, with no disease names, no ingestion badges, and no brand wordmark.
+    Until then, the homepage hero and social image use frame 04, and the download row uses frames 04, 07, and 03.
