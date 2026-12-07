@@ -1,110 +1,110 @@
 {
     "meta": {
-        "title": "Ätherische Öle Guide & Rezepte - Ihr vollständiger Begleiter für natürliches Wohlbefinden",
-        "description": "Entdecken Sie 650+ Gesundheitszustände, 150+ ätherische Öle und 590+ Diffuser-Mischungen – jetzt mit eigenen Bereichen für Schwangerschaft, Kinder & Krebs. Ihr vollständiger Leitfaden für natürliches Wohlbefinden mit Expertenprotokollen und intelligenter Nachverfolgung. Jetzt herunterladen!",
-        "ogTitle": "Ätherische Öle Guide & Rezepte - Ihr vollständiger Begleiter für natürliches Wohlbefinden",
-        "ogDescription": "650+ Gesundheitszustände · 150+ Öle · 590+ Mischungen · neu: Bereiche für Schwangerschaft, Kinder & Krebs. Die ultimative Aromatherapie-App für natürliches Wohlbefinden. Kostenlos herunterladen!",
-        "twitterTitle": "Ätherische Öle Guide & Rezepte App",
-        "twitterDescription": "650+ Gesundheitszustände · 150+ Öle · 590+ Mischungen · neu: Bereiche für Schwangerschaft, Kinder & Krebs. Ihr vollständiger Begleiter für natürliches Wohlbefinden."
+        "title": "Ätherische Öle Guide & Rezepte – Aromatherapie-Nachschlagewerk und Rezepte",
+        "description": "Entdecken Sie 150+ ätherische Öle, 590+ Diffuser-Rezepte und Sicherheitshinweise für Schwangerschaft und Kinder. Ein edukatives Aromatherapie-Nachschlagewerk mit Mischungen und Einkaufsliste.",
+        "ogTitle": "Ätherische Öle Guide & Rezepte – Aromatherapie-Nachschlagewerk und Rezepte",
+        "ogDescription": "150+ Öle · 590+ Diffuser-Rezepte · Sicherheitshinweise für Schwangerschaft und Kinder. Ein edukatives Aromatherapie-Nachschlagewerk. Bewertung 4,9.",
+        "twitterTitle": "Ätherische Öle Guide & Rezepte",
+        "twitterDescription": "150+ Öle, 590+ Diffuser-Rezepte und Sicherheitshinweise. Ein edukatives Aromatherapie-Nachschlagewerk. Bewertung 4,9."
     },
     "nav": {
         "home": "Start",
         "benefits": "Vorteile",
-        "health": "Gesundheit",
+        "health": "Ideen",
         "howToUse": "Anwendung",
         "faq": "FAQ",
         "download": "Herunterladen",
         "getTheApp": "App holen"
     },
     "hero": {
-        "headline": "Ihr vollständiger Leitfaden für natürliches Wohlbefinden",
-        "subheadline": "Entdecken Sie 650+ Gesundheitszustände, 150+ ätherische Öle und eigene Bereiche für Schwangerschaft, Kinder & Krebs - alles in einer wunderschön gestalteten App. Verwandeln Sie Ihre Wellness-Reise noch heute.",
+        "headline": "Ihr Aromatherapie-Nachschlagewerk und Rezeptbuch",
+        "subheadline": "Entdecken Sie 150+ ätherische Öle, 590+ Diffuser-Rezepte und Sicherheitshinweise für Schwangerschaft und Kinder — ein praktischer Leitfaden zum Mischen, Lernen und für duftende Alltagsroutinen.",
         "downloadAppStore": "Kostenlos im App Store herunterladen",
         "downloadAppStoreMobile": "Kostenlos im<br>App Store herunterladen",
-        "subscribeTips": "Für Wellness-Tipps abonnieren",
-        "subscribeTipsMobile": "Für Wellness-Tipps<br>abonnieren"
+        "subscribeTips": "Aromatherapie-Notizen abonnieren",
+        "subscribeTipsMobile": "Aromatherapie-<br>Notizen abonnieren"
     },
     "benefits": {
         "section1": {
-            "title": "Finden Sie natürliche Lösungen für 650+ Gesundheitszustände",
-            "description": "Von Erkältungen und Schlaflosigkeit bis hin zu Angst und Verdauungsproblemen - plus eigene Sicherheits-Guides für Schwangerschaft, kleine Kinder und die Krebsbegleitung - entdecken Sie medizinisch recherchierte Protokolle, die Ihnen helfen, Wellness-Anliegen in jeder Lebensphase natürlich zu behandeln. Jeder Zustand enthält Anwendungsmethoden, Sicherheitshinweise und Expertenempfehlungen.",
-            "highlight": "Hören Sie auf zu raten. Beginnen Sie mit Zuversicht zu heilen."
+            "title": "Eine Bibliothek traditioneller Anwendungen",
+            "description": "Stöbern Sie in traditionellen Aromatherapie-Notizen zu Alltag, Ruhe und Raumatmosphäre sowie in Sicherheitshinweisen für Schwangerschaft und Kinder. Jeder Eintrag ist eine Bildungsreferenz: wie Menschen ein Öl im Diffuser oder, verdünnt, auf der Haut verwendet haben und was sie meiden. Kein Behandlungsplan.",
+            "highlight": "Traditionelle Anwendungen kennenlernen. Zuerst die Sicherheitshinweise lesen."
         },
         "kidsPregnancy": {
-            "title": "Sanfte Guides für Kinder & Schwangerschaft",
-            "description": "Eigene Bereiche für Babys und Kinder sowie für Schwangerschaft und Geburt – mit Verdünnungs- und Dosierungsempfehlungen nach Alter und Trimester. Von Hautpflege und Bauchbeschwerden bis zu unruhigen Nächten und Schwangerschaftsübelkeit: Jedes Protokoll enthält klare Sicherheitshinweise, was Sie anwenden können, wie Sie richtig verdünnen und welche Öle Sie meiden sollten.",
-            "highlight": "Sicherheit zuerst – für Ihre wachsende Familie."
+            "title": "Sicherheitshinweise für Kinder und Schwangerschaft",
+            "description": "Bildungsnotizen für Babys, Kinder und die Schwangerschaft, einschließlich Verdünnungsideen nach Alter und Trimester und Ölen, die viele Menschen meiden. Sprechen Sie mit einer medizinischen Fachperson, bevor Sie ätherische Öle bei Kindern oder in der Schwangerschaft verwenden. Dies ist eine Referenz, kein Versorgungsplan.",
+            "highlight": "Sicherheitshinweise für Ihre Familie — keine medizinische Beratung."
         },
         "section2": {
-            "title": "Expertenwissen auf einen Blick",
-            "description": "Greifen Sie auf detaillierte Profile von 150+ ätherischen Ölen zu. Erfahren Sie mehr über therapeutische Vorteile, Sicherheitsüberlegungen und Anwendungsmethoden. Ob Anfänger oder erfahrener Enthusiast - finden Sie alles, was Sie brauchen, um Öle sicher und effektiv zu nutzen.",
-            "highlight": "Ihre Taschen-Aromatherapie-Enzyklopädie."
+            "title": "Ölprofile für die Hosentasche",
+            "description": "Lesen Sie Profile zu 150+ ätherischen Ölen. Sehen Sie, wie jedes Öl traditionell verwendet wird, plus Sicherheitshinweise für den Diffuser und für verdünnten Hautkontakt. Nützlich für Einsteiger und für alle, die schon mischen.",
+            "highlight": "Ihr Aromatherapie-Nachschlagewerk für die Tasche."
         },
         "section3": {
             "title": "Nie wieder ohne Ihre Favoriten",
             "description": "Verfolgen Sie Ihre persönliche Ölsammlung und sehen Sie sofort, welche Diffuser-Rezepte Sie mit Ihren vorhandenen Ölen zubereiten können. Führen Sie eine Einkaufsliste mit Kaufhistorie und erhalten Sie intelligente Nachbestellvorschläge – so wissen Sie immer, was Sie als Nächstes kaufen sollten.",
-            "highlight": "Wohlbefinden ohne Sorgen."
+            "highlight": "Ihre Sammlung, bereit wenn Sie mischen."
         },
         "section4": {
-            "title": "Schaffen Sie perfekte Atmosphären",
-            "description": "Greifen Sie auf 590+ von Experten erstellte Diffuser-Mischungen für Konzentration, Ruhe, Energie, Schlaf und Stimmung zu. Speichern Sie Ihre Favoriten, erstellen Sie individuelle Mischungen mit Ihrem Inventar und verwandeln Sie jeden Raum mit der Kraft der Aromatherapie.",
-            "highlight": "Die richtige Mischung für jeden Moment."
+            "title": "Den Duft eines Raumes setzen",
+            "description": "Öffnen Sie 590+ Diffuser-Rezepte, die viele Menschen für einen frischeren Raum, ein Gefühl der Ruhe oder einen geruhsamen Abend nutzen. Speichern Sie Favoriten und mischen Sie eigene Düfte aus den Ölen, die Sie schon haben.",
+            "highlight": "Eine Mischung für den Moment."
         },
         "section5": {
-            "title": "Tägliche Anleitung für Ihre Wellness-Reise",
-            "description": "Erhalten Sie personalisierte tägliche Öl-Highlights, Wellness-Tipps und Anwendungsempfehlungen. Lernen Sie neue Wege, ätherische Öle in Ihre Routine zu integrieren und entdecken Sie Vorteile, von denen Sie nie wussten, dass sie existieren.",
-            "highlight": "Erweitern Sie Ihr Wissen jeden Tag."
+            "title": "Täglich ein Öl zum Entdecken",
+            "description": "Erhalten Sie täglich ein Öl im Blickpunkt und praktische Notizen zur traditionellen aromatischen Verwendung. Sehen Sie, wie Menschen ätherische Öle in gewöhnliche Routinen einbauen — als Bildung, nicht als Ergebnisversprechen.",
+            "highlight": "Jeden Tag ein wenig dazulernen."
         }
     },
     "healthBenefits": {
-        "title": "Verwandeln Sie Ihre Gesundheit auf natürliche Weise",
-        "subtitle": "Entdecken Sie, wie ätherische Öle Ihre Wellness-Reise unterstützen können",
+        "title": "Aromatische Ideen für den Alltag",
+        "subtitle": "Traditionelle Anwendungen, die viele Menschen erkunden. Bildungsinformationen, keine medizinische Beratung.",
         "cards": {
             "sleep": {
-                "title": "Besserer Schlaf",
-                "description": "Schlafen Sie schneller ein und wachen Sie erholt auf mit beruhigenden Mischungen wie Lavendel und Zeder."
+                "title": "Ruhige Abende",
+                "description": "Viele Menschen verduften abends Lavendel oder Zedernholz. Traditionell verwendet, um ein Gefühl der Ruhe zur Schlafenszeit zu unterstützen."
             },
             "stress": {
-                "title": "Weniger Stress",
-                "description": "Finden Sie Frieden und Balance mit angstlindernden Ölen wie Bergamotte und Ylang-Ylang."
+                "title": "Ein Gefühl der Ruhe",
+                "description": "Viele Menschen nutzen Bergamotte oder Ylang-Ylang, wenn sie einen ruhigeren Moment möchten. Diese Düfte werden traditionell verwendet, um ein Gefühl der Ruhe zu unterstützen."
             },
             "focus": {
-                "title": "Verbesserte Konzentration",
-                "description": "Steigern Sie Konzentration und Produktivität natürlich mit Pfefferminze und Zitrone."
+                "title": "Ein frischerer Raum",
+                "description": "Viele Menschen verduften Pfefferminze oder Zitrone, wenn sie eine frischere Atmosphäre zum Lesen oder Arbeiten möchten."
             },
             "immune": {
-                "title": "Immununterstützung",
-                "description": "Stärken Sie die natürlichen Abwehrkräfte Ihres Körpers mit Teebaum und Eukalyptus."
+                "title": "Klare, frische Düfte",
+                "description": "Viele Menschen verduften Teebaum oder Eukalyptus für einen klaren, frischen Duft im Raum. Traditionell in aromatischen Routinen verwendet."
             },
             "pain": {
-                "title": "Schmerzlinderung",
-                "description": "Lindern Sie Kopfschmerzen, Muskelverspannungen und Beschwerden mit Weihrauch und Kamille."
+                "title": "Ruhige Rituale",
+                "description": "Viele Menschen verwenden verdünnten Weihrauch oder Kamille auf der Haut als Teil eines ruhigen Rituals. Lesen Sie die Sicherheitshinweise und machen Sie zuerst einen Patch-Test."
             },
             "mood": {
-                "title": "Stimmungshebung",
-                "description": "Heben Sie Ihre Stimmung und bekämpfen Sie niedergeschlagene Gefühle mit Zitrusölen wie Orange und Grapefruit."
+                "title": "Eine leichtere Atmosphäre",
+                "description": "Viele Menschen nutzen Zitrusöle wie Orange oder Grapefruit, wenn sie eine leichtere Stimmung im Raum möchten. Traditionell für einen angenehmen Duft verwendet."
             }
         }
     },
     "howToUse": {
-        "title": "Einfache Möglichkeiten, ätherische Öle zu verwenden",
-        "subtitle": "Einfache Methoden für maximalen Nutzen",
+        "title": "Einfache Wege, ätherische Öle zu genießen",
+        "subtitle": "Aromatische Ideen und verdünnter Hautkontakt — nicht zum Schlucken",
         "methods": {
             "diffusion": {
                 "title": "Verdunstung",
-                "description": "Geben Sie 3-5 Tropfen in Ihren Diffuser für raumweite Vorteile. Perfekt zum Erstellen von Atmosphäre und Genießen von Aromatherapie in Ihrem Raum."
+                "description": "Geben Sie 3–5 Tropfen in einen Diffuser, um einen Raum zu beduften. Eine einfache Art, Aromatherapie in einem Raum zu genießen."
             },
             "topical": {
                 "title": "Topisch",
-                "description": "Verdünnen Sie mit Trägeröl und tragen Sie es auf Pulsstellen, Schläfen oder betroffene Bereiche auf. Führen Sie immer zuerst einen Patch-Test durch."
+                "description": "Mit einem Trägeröl verdünnen und auf Pulspunkte oder Schläfen auftragen. Immer zuerst einen Patch-Test machen."
             },
             "inhalation": {
                 "title": "Inhalation",
-                "description": "Atmen Sie direkt aus der Flasche, verwenden Sie einen Diffuser oder geben Sie es in eine Schüssel mit heißem Wasser zur Dampfinhalation."
+                "description": "Riechen Sie am Öl aus der Flasche oder nutzen Sie einen Diffuser. Für Dampf geben Sie einige Tropfen in eine Schüssel heißes Wasser und atmen den Dampf vorsichtig ein. Schlucken Sie weder das Wasser noch das Öl."
             },
             "bath": {
                 "title": "Bad",
-                "description": "Geben Sie 5-10 Tropfen in ein warmes Bad zur Entspannung. Mischen Sie mit Bittersalz oder Trägeröl, bevor Sie es dem Wasser hinzufügen."
+                "description": "Mischen Sie 5–10 Tropfen mit einem Trägeröl oder Bittersalz und geben Sie die Mischung dann in ein warmes Bad."
             }
         }
     },
@@ -114,23 +114,23 @@
         "questions": [
             {
                 "question": "Was sind ätherische Öle und wie funktionieren sie?",
-                "answer": "Ätherische Öle sind konzentrierte Pflanzenextrakte, die den natürlichen Duft und die vorteilhaften Eigenschaften von Pflanzen einfangen. Sie wirken durch Aromatherapie (Einatmen) oder topische Anwendung und interagieren mit den Systemen Ihres Körpers, um Wohlbefinden zu fördern. Jedes Öl enthält einzigartige Verbindungen, die die physische und emotionale Gesundheit unterstützen können."
+                "answer": "Ätherische Öle sind konzentrierte Pflanzenauszüge, die den Duft einer Pflanze tragen. Menschen nutzen sie als Aromatherapie, indem sie den Duft genießen oder sie verdünnen, bevor sie die Haut berühren. Diese App erklärt traditionelle Anwendungen und Sicherheitshinweise. Sie beschreibt Öle nicht als Medizin."
             },
             {
-                "question": "Sind ätherische Öle sicher für die innere Anwendung?",
-                "answer": "Die innere Anwendung von ätherischen Ölen sollte nur unter Anleitung eines qualifizierten Gesundheitsfachmanns oder zertifizierten Aromatherapeuten erfolgen. Während einige Öle allgemein als sicher für die innere Anwendung in kleinen Mengen anerkannt sind, können andere toxisch sein. Unsere App bietet Sicherheitsinformationen für jedes Öl, aber konsultieren Sie immer einen Fachmann vor der inneren Anwendung."
+                "question": "Empfiehlt diese App, ätherische Öle zu schlucken?",
+                "answer": "Nein. Diese App empfiehlt nicht, ätherische Öle zu schlucken oder sie Speisen oder Getränken zuzusetzen. Manche Öle sind giftig, wenn man sie schluckt. Fragen zur inneren Anwendung gehören zu einer qualifizierten medizinischen Fachperson. Die Sicherheitshinweise in der App dienen nur der Bildung."
             },
             {
                 "question": "Wie wähle ich das richtige ätherische Öl für meine Bedürfnisse?",
-                "answer": "Unsere App macht es einfach! Suchen Sie in 650+ Gesundheitszuständen, um empfohlene Öle zu finden, oder durchsuchen Sie unsere Datenbank von 150+ ätherischen Ölen nach ihren Vorteilen. Jedes Ölprofil enthält therapeutische Eigenschaften, Sicherheitsüberlegungen und empfohlene Anwendungen. Beginnen Sie mit beliebten Ölen wie Lavendel zur Entspannung oder Pfefferminze für Energie."
+                "answer": "Stöbern Sie in Notizen zur traditionellen Verwendung oder in der Bibliothek von 150+ Ölen. Jedes Profil beschreibt traditionelle aromatische Verwendung, verdünnten Hautkontakt und Sicherheitshinweise. Viele beginnen mit Lavendel für einen ruhigen Duft oder Pfefferminze für einen frischen Duft."
             },
             {
                 "question": "Was ist der Unterschied zwischen reinen und synthetischen Ölen?",
-                "answer": "Reine ätherische Öle sind 100% natürliche Pflanzenextrakte ohne Zusätze oder synthetische Verbindungen. Synthetische Öle sind im Labor erstellte Düfte, die ähnlich riechen können, aber keine therapeutischen Vorteile haben. Reine Öle werden auf Reinheit und Wirksamkeit getestet, um sicherzustellen, dass Sie die vollen Wellness-Vorteile erhalten. Unsere App hilft Ihnen, Qualitätsindikatoren für jedes Öl zu identifizieren."
+                "answer": "Reine ätherische Öle sind Pflanzenauszüge ohne zugesetzten synthetischen Duft. Synthetische Düfte können ähnlich riechen, sind aber nicht derselbe Pflanzenauszug. Diese App ist eine Referenz für traditionelle aromatische Verwendung. Sie verspricht kein gesundheitliches Ergebnis."
             },
             {
                 "question": "Kann ich ätherische Öle während der Schwangerschaft verwenden?",
-                "answer": "Einige ätherische Öle sollten während der Schwangerschaft vermieden werden, besonders im ersten Trimester. Sichere Optionen umfassen typischerweise Lavendel, Kamille und Ylang-Ylang bei richtiger Verdünnung. Konsultieren Sie immer Ihren Arzt, bevor Sie ätherische Öle während der Schwangerschaft verwenden. Unsere App bietet jetzt einen eigenen Schwangerschafts-Bereich mit trimesterspezifischen Sicherheitshinweisen, Dosierungsempfehlungen und zu vermeidenden Ölen."
+                "answer": "Manche ätherischen Öle meidet man in der Schwangerschaft besser, besonders im ersten Trimester. Der Schwangerschaftsbereich ist eine Sicherheitsreferenz mit Verdünnungshinweisen und Ölen, die viele Menschen meiden. Das ist keine medizinische Beratung. Sprechen Sie mit einer medizinischen Fachperson, bevor Sie in der Schwangerschaft ein ätherisches Öl verwenden."
             },
             {
                 "question": "Wie sollte ich meine ätherischen Öle lagern?",
@@ -142,15 +142,15 @@
             },
             {
                 "question": "Können Kinder ätherische Öle sicher verwenden?",
-                "answer": "Ja, aber mit extra Vorsicht. Kinderhaut ist empfindlicher, also verwenden Sie immer höhere Verdünnungsverhältnisse (1 Tropfen pro Esslöffel Trägeröl für Kinder ab 2 Jahren). Einige Öle wie Eukalyptus und Pfefferminze sollten für junge Kinder vermieden werden. Unsere App bietet jetzt einen eigenen Kinder-Bereich mit altersspezifischen Dosierungsempfehlungen und Sicherheitsrichtlinien für jedes ätherische Öl."
+                "answer": "Die Haut von Kindern ist empfindlicher, und manche Öle, darunter Eukalyptus und Pfefferminze, werden bei kleinen Kindern oft gemieden. Der Kinderbereich ist eine Bildungsreferenz zur Sicherheit mit Hinweisen zum Alter. Sprechen Sie mit einer medizinischen Fachperson, bevor Sie ätherische Öle bei Kindern verwenden. Diese App gibt keine Dosis für ein Kind an."
             },
             {
                 "question": "Wie viele Tropfen ätherisches Öl sollte ich verwenden?",
-                "answer": "Es hängt von der Verwendung ab: Zum Verdunsten verwenden Sie 3-5 Tropfen pro 100ml Wasser. Für topische Anwendung verwenden Sie eine 1-3%ige Verdünnung (3-6 Tropfen pro Teelöffel Trägeröl für Erwachsene). Für Bäder verwenden Sie 5-10 Tropfen gemischt mit einem Dispergiermittel wie Bittersalz. Unsere App bietet spezifische Empfehlungen für jede Anwendungsmethode."
+                "answer": "Für einen Diffuser lautet eine übliche Bildungsnotiz 3–5 Tropfen im Wasserbehälter. Für die Haut Erwachsener lautet eine übliche Notiz eine Verdünnung von 1–3 % in einem Trägeröl. Für ein Bad mischen Sie 5–10 Tropfen in ein Trägeröl oder in Salz, bevor sie das Wasser berühren. Das sind Bildungsnotizen zu Duft und Haut, keine Dosis für eine Erkrankung."
             },
             {
                 "question": "Was sind die besten ätherischen Öle für Anfänger?",
-                "answer": "Große Einsteigeröle sind: Lavendel (Entspannung, Schlaf), Pfefferminze (Energie, Kopfschmerzen), Zitrone (Stimmung, Reinigung), Teebaum (Hautunterstützung, Immunität) und Weihrauch (allgemeines Wohlbefinden). Diese vielseitigen Öle haben mehrere Verwendungsmöglichkeiten und sind bei richtiger Verdünnung allgemein sicher. Unsere App bietet anfängerfreundliche Anleitungen und Rezepte."
+                "answer": "Beliebte Ausgangspunkte sind Lavendel für einen ruhigen Duft und Abendroutinen, Pfefferminze für einen frischen Duft, Zitrone für einen hellen Duft und die Haushaltsreinigung, Teebaum für Hautpflege-Routinen nach einem Patch-Test und Weihrauch als klassisches aromatisches Öl. Vor Hautkontakt verdünnen. Das ist kein Behandlungsleitfaden."
             },
             {
                 "question": "Wie lange halten ätherische Öle?",
@@ -158,33 +158,33 @@
             },
             {
                 "question": "Kann ich verschiedene ätherische Öle mischen?",
-                "answer": "Absolut! Das Mischen von Ölen kann synergetische Effekte und individuelle Aromen erzeugen. Unsere App enthält 590+ von Experten erstellte Diffuser-Mischungen und ermöglicht es Ihnen, eigene Kombinationen zu erstellen und zu speichern. Beginnen Sie mit einfachen 2-3-Öl-Mischungen und folgen Sie unseren Mischrichtlinien für ausgewogene, effektive Ergebnisse."
+                "answer": "Ja. Mischen erzeugt einen eigenen Duft. Die App enthält 590+ Diffuser-Rezepte und lässt Sie eigene speichern. Beginnen Sie mit zwei oder drei Ölen."
             },
             {
                 "question": "Was ist der Unterschied zwischen Verdunsten und topischer Anwendung?",
-                "answer": "Verdunsten setzt Ölmoleküle in die Luft zum Einatmen frei und beeinflusst Stimmung und Atemsystem. Es ist großartig für Atmosphäre und Luftreinigung. Topische Anwendung beinhaltet das Auftragen verdünnter Öle auf die Haut für gezielte Vorteile. Beide Methoden haben einzigartige Vorteile, und unsere App bietet detaillierte Anleitungen für jeden Ansatz."
+                "answer": "Ein Diffuser gibt Duft an die Luft ab. Viele Menschen nutzen ihn für die Atmosphäre eines Raumes. Auftragen auf die Haut bedeutet ein verdünntes Öl und braucht ein Trägeröl sowie einen Patch-Test. Die App erklärt beides als Bildungsnotizen. Sie empfiehlt nicht, Öle zu schlucken."
             },
             {
-                "question": "Basieren Ihre Empfehlungen auf wissenschaftlicher Forschung?",
-                "answer": "Unsere Datenbank enthält Informationen aus begutachteter Forschung, traditioneller Verwendung und zertifizierten Aromatherapie-Praktiken. Während ätherische Öle Wellness-Unterstützung bieten, dient unser Inhalt nur zu Informationszwecken und ist nicht zur Diagnose, Behandlung oder Heilung gedacht. Konsultieren Sie immer medizinische Fachkräfte bei gesundheitlichen Bedenken."
+                "question": "Woher stammen die Notizen in der App?",
+                "answer": "Die Einträge stützen sich auf veröffentlichte Aromatherapie-Literatur und traditionelle Verwendung. Sie sind nur Bildungsinformationen. Diese App diagnostiziert keine Krankheit, behandelt sie nicht, heilt sie nicht und beugt ihr nicht vor. Sprechen Sie mit einer medizinischen Fachperson über gesundheitliche Fragen."
             },
             {
                 "question": "Wie kann die Ätherische Öle App mir helfen?",
-                "answer": "Unsere App ist Ihr vollständiger Wellness-Begleiter! Greifen Sie auf 650+ Gesundheitszustände mit empfohlenen Ölen zu, erkunden Sie 150+ Profile ätherischer Öle, entdecken Sie 590+ Diffuser-Mischungen, nutzen Sie eigene Sicherheits-Guides für Schwangerschaft, Kinder und Krebsbegleitung, verfolgen Sie Ihr Inventar, erhalten Sie tägliche Wellness-Tipps und speichern Sie Ihre Lieblingsrezepte. Laden Sie kostenlos auf iOS und Android herunter, um Ihre natürliche Wellness-Reise heute zu beginnen."
+                "answer": "Die App ist ein edukatives Aromatherapie-Nachschlagewerk. Stöbern Sie in Notizen zur traditionellen Verwendung, 150+ Ölprofilen und 590+ Diffuser-Rezepten. Lesen Sie Sicherheitshinweise für Schwangerschaft und Kinder, verfolgen Sie Ihre Öle und speichern Sie Rezepte. Kostenlos für iOS und Android."
             }
         ]
     },
     "testimonials": {
         "title": "Geliebt von Tausenden",
-        "subtitle": "Treten Sie unserer Gemeinschaft von Wellness-Enthusiasten bei",
+        "subtitle": "Menschen, die mischen und Aromatherapie lernen",
         "quotes": [
             {
-                "text": "Diese App hat meine Wellness-Routine verwandelt! Die Gesundheitsprotokolle sind punktgenau, und das Verfolgen meines Ölinventars spart mir so viel Zeit. Sehr empfehlenswert für alle, die es mit natürlicher Gesundheit ernst meinen.",
+                "text": "Die Ölbibliothek und die Sicherheitshinweise sind klar, und das Verfolgen meines Inventars spart Zeit. Ich empfehle sie allen, die Aromatherapie lernen.",
                 "author": "Sarah Johnson",
                 "handle": "@sarahwellness"
             },
             {
-                "text": "Als Anfänger machten die geführte Einführung und Expertenrezepte das Mischen von Diffuser-Mischungen einfach und spaßig. Die Suchfunktion der App hilft mir, schnell Öle für spezifische Bedürfnisse zu finden.",
+                "text": "Als Einsteiger haben die Rezepte das Mischen für den Diffuser einfach und unterhaltsam gemacht. Die Suche hilft mir, schnell ein Öl oder ein Rezept zu finden.",
                 "author": "Lisa Chen",
                 "handle": "@lisaromatherapy"
             },
@@ -194,15 +194,15 @@
                 "handle": "@emilyoils"
             },
             {
-                "text": "Die 650+ Gesundheitszustände und Protokolle sind ein Game-Changer. Ich kann jetzt natürliche Lösungen für häufige Probleme mit medizinisch recherchierter Anleitung finden. Perfekt für meine täglichen Wellness-Bedürfnisse!",
+                "text": "Die Bibliothek traditioneller Anwendungen lässt sich leicht durchstöbern, und die Sicherheitshinweise erinnern mich, vor dem Verduften oder Verdünnen nachzusehen. Sie ist mein alltägliches Aromatherapie-Nachschlagewerk geworden.",
                 "author": "Anna Rivera",
-                "handle": "@annanaturalhealth"
+                "handle": "@annarecipes"
             }
         ]
     },
     "download": {
-        "title": "Beginnen Sie Ihre Wellness-Reise noch heute",
-        "subtitle": "Jetzt herunterladen und sofortigen Zugang zu 650+ Gesundheitszuständen, 150+ Ölen und eigenen Guides für Schwangerschaft, Kinder & Krebs erhalten",
+        "title": "Heute mit dem Entdecken beginnen",
+        "subtitle": "Laden Sie das edukative Nachschlagewerk herunter: 150+ Öle, 590+ Diffuser-Rezepte und Sicherheitshinweise für Schwangerschaft und Kinder. Bewertung 4,9.",
         "button": "Kostenlos im App Store herunterladen",
         "buttonMobile": "Kostenlos<br>im App Store herunterladen",
         "appStoreAlt": "Im App Store herunterladen",
@@ -217,20 +217,20 @@
         "emailTitle": "Per E-Mail teilen"
     },
     "subscribe": {
-        "title": "Wöchentliche Wellness-Tipps erhalten",
-        "subtitle": "Abonnieren Sie für exklusive Angebote, neue Mischrezepte und Experten-Gesundheitstipps direkt in Ihren Posteingang",
+        "title": "Aromatherapie-Notizen per E-Mail",
+        "subtitle": "Gelegentlich Rezepte, Neuigkeiten zur App und Bildungsnotizen. Keine medizinische Beratung.",
         "privacy": "Wir respektieren Ihre Privatsphäre. Jederzeit abbestellen."
     },
     "footer": {
         "about": {
             "title": "Über Ätherische Öle Guide & Rezepte.",
-            "description": "Ätherische Öle, Aromatherapie und Diffuser-Rezepte - alles in einer intelligenten App, die Wellness einfach und effektiv macht. Expertenwissen, intelligente Werkzeuge und praktische Tipps für Ihre natürliche Wellness-Reise."
+            "description": "Ätherische Öle, Diffuser-Rezepte und Sicherheitshinweise in einer App — ein edukatives Aromatherapie-Nachschlagewerk zum Mischen und Lernen."
         },
         "siteLinks": {
             "title": "Seitenlinks.",
             "home": "Start",
             "benefits": "Vorteile",
-            "health": "Gesundheit",
+            "health": "Ideen",
             "howToUse": "Anwendung",
             "faq": "FAQ",
             "download": "Herunterladen",
@@ -244,7 +244,8 @@
         },
         "copyright": "© Copyright Ätherische Öle Guide & Rezepte",
         "designBy": "Design von styleshout",
-        "disclaimer1": "Nur zu Informationszwecken. Nicht zur medizinischen Diagnose, Behandlung, Heilung oder Prävention gedacht. Aussagen nicht von der Food and Drug Administration bewertet.",
+        "banner": "Nur Bildungsinformationen, keine medizinische Beratung. Diese App diagnostiziert keine Krankheit, behandelt sie nicht, heilt sie nicht und beugt ihr nicht vor. Sprechen Sie mit einer medizinischen Fachperson, bevor Sie ätherische Öle verwenden, besonders in der Schwangerschaft, bei Kindern, Haustieren oder wenn Sie eine Erkrankung haben.",
+        "disclaimer1": "Nur Bildungsinformationen, keine medizinische Beratung. Diese App diagnostiziert keine Krankheit, behandelt sie nicht, heilt sie nicht und beugt ihr nicht vor. Sprechen Sie mit einer medizinischen Fachperson, bevor Sie ätherische Öle verwenden, besonders in der Schwangerschaft, bei Kindern, Haustieren oder wenn Sie eine Erkrankung haben.",
         "disclaimer2": "Unabhängig entwickelt von Appostu SRL. Diese App enthält originelle Inhalte und ist nicht mit einem Hersteller oder einer Marke für ätherische Öle verbunden, von diesem unterstützt oder gesponsert.",
         "backToTop": "Nach oben"
     },

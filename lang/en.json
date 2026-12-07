@@ -1,110 +1,110 @@
 {
     "meta": {
-        "title": "Essential Oils Guide & Recipes – Your Complete Natural Wellness Companion",
-        "description": "Discover 650+ health conditions, 150+ essential oils, and 590+ diffuser blends — now with dedicated Pregnancy, Kids & Cancer Support guides. Your complete guide to natural wellness with expert protocols and smart tracking. Download now!",
-        "ogTitle": "Essential Oils Guide & Recipes – Your Complete Natural Wellness Companion",
-        "ogDescription": "650+ health conditions • 150+ oils • 590+ blends • new Pregnancy, Kids & Cancer Support guides. The ultimate aromatherapy app for natural wellness. Download free today!",
-        "twitterTitle": "Essential Oils Guide & Recipes App",
-        "twitterDescription": "650+ health conditions • 150+ oils • 590+ blends • new Pregnancy, Kids & Cancer Support guides. Your complete natural wellness companion."
+        "title": "Essential Oils Guide & Recipes – Aromatherapy Reference & Recipes",
+        "description": "Explore 150+ essential oils, 590+ diffuser recipes, and safety notes for pregnancy and children. An educational aromatherapy reference with blends and a shopping list.",
+        "ogTitle": "Essential Oils Guide & Recipes – Aromatherapy Reference & Recipes",
+        "ogDescription": "150+ oils • 590+ diffuser recipes • safety notes for pregnancy and children. An educational aromatherapy reference. Rated 4.9.",
+        "twitterTitle": "Essential Oils Guide & Recipes",
+        "twitterDescription": "150+ oils, 590+ diffuser recipes, and safety notes. An educational aromatherapy reference. Rated 4.9."
     },
     "nav": {
         "home": "Home",
         "benefits": "Benefits",
-        "health": "Health",
+        "health": "Ideas",
         "howToUse": "How to Use",
         "faq": "FAQ",
         "download": "Download",
         "getTheApp": "Get The App"
     },
     "hero": {
-        "headline": "Your Complete Guide to Natural Wellness",
-        "subheadline": "Discover 650+ health conditions, 150+ essential oils, and dedicated Pregnancy, Kids & Cancer Support guides — all in one beautifully designed app. Transform your wellness journey today.",
+        "headline": "Your Aromatherapy Reference & Recipe Library",
+        "subheadline": "Explore 150+ essential oils, 590+ diffuser recipes, and safety notes for pregnancy and children — a practical guide for blending, learning, and everyday aromatic routines.",
         "downloadAppStore": "Download Free on App Store",
         "downloadAppStoreMobile": "Download Free<br>on App Store",
-        "subscribeTips": "Subscribe for Wellness Tips",
-        "subscribeTipsMobile": "Subscribe for<br>Wellness Tips"
+        "subscribeTips": "Subscribe for Aromatherapy Notes",
+        "subscribeTipsMobile": "Subscribe for<br>Aromatherapy Notes"
     },
     "benefits": {
         "section1": {
-            "title": "Find Natural Solutions for 650+ Health Conditions",
-            "description": "From colds and insomnia to anxiety and digestive issues — plus dedicated safety guides for pregnancy, young children, and cancer care — discover medically researched protocols that help you address wellness concerns naturally at every life stage. Each condition includes application methods, safety notes, and expert recommendations.",
-            "highlight": "Stop guessing. Start healing with confidence."
+            "title": "A Library of Traditional Uses",
+            "description": "Browse traditional aromatherapy notes for everyday routines, rest, and the atmosphere of a room, plus safety notes for pregnancy and children. Each entry is an educational reference: how people have used an oil in a diffuser or, diluted, on the skin, and what to avoid. It is not a treatment plan.",
+            "highlight": "Learn traditional uses. Read the safety notes first."
         },
         "kidsPregnancy": {
-            "title": "Gentle Guides for Kids & Pregnancy",
-            "description": "Dedicated sections for infants and children, and for pregnancy, labor and childbirth — with dilution and dosing guidance by age and trimester. From skin care and tummy troubles to restless nights and morning sickness, every protocol includes clear safety notes on what to use, how to dilute, and which oils to avoid.",
-            "highlight": "Safety-first care for your growing family."
+            "title": "Safety Notes for Children & Pregnancy",
+            "description": "Educational notes for infants, children, and pregnancy, including dilution ideas by age and trimester and oils many people choose to avoid. Talk to a healthcare professional before using essential oils with children or during pregnancy. This is a reference, not a care plan.",
+            "highlight": "Safety notes for your family — not medical advice."
         },
         "section2": {
-            "title": "Expert Knowledge at Your Fingertips",
-            "description": "Access in-depth profiles for 150+ essential oils. Learn therapeutic benefits, safety considerations, and application methods. Whether you're a beginner or experienced enthusiast, find everything you need to use oils safely and effectively.",
-            "highlight": "Your pocket aromatherapy encyclopedia."
+            "title": "Oil Profiles in Your Pocket",
+            "description": "Read profiles for 150+ essential oils. See how each oil is traditionally used, plus safety notes for the diffuser and for diluted skin contact. Useful if you are new to aromatherapy or already blending.",
+            "highlight": "Your pocket aromatherapy reference."
         },
         "section3": {
             "title": "Never Run Out of Your Favorites",
             "description": "Track your personal oil collection and instantly see which diffuser recipes you can make with the oils you already own. Keep a shopping list with purchase history and get smart restock suggestions, so you always know what to buy next.",
-            "highlight": "Wellness without the worry."
+            "highlight": "Your collection, ready when you blend."
         },
         "section4": {
-            "title": "Create Perfect Atmospheres",
-            "description": "Access 590+ expert-crafted diffuser blends for focus, calm, energy, sleep, and mood. Save your favorites, create custom blends using your inventory, and transform any space with the power of aromatherapy.",
-            "highlight": "The right blend for every moment."
+            "title": "Set the Scent of a Room",
+            "description": "Open 590+ diffuser recipes people use for a brighter room, a sense of calm, or a restful evening. Save favorites and create your own blends from the oils you already own.",
+            "highlight": "A blend for the moment."
         },
         "section5": {
-            "title": "Daily Guidance for Your Wellness Journey",
-            "description": "Receive personalized daily oil spotlights, wellness tips, and usage recommendations. Learn new ways to incorporate essential oils into your routine and discover benefits you never knew existed.",
-            "highlight": "Grow your knowledge every day."
+            "title": "A Daily Oil to Explore",
+            "description": "Get a daily oil spotlight and practical notes on traditional aromatic use. Learn how people bring essential oils into ordinary routines — as education, not a promise of results.",
+            "highlight": "Learn a little more each day."
         }
     },
     "healthBenefits": {
-        "title": "Transform Your Health Naturally",
-        "subtitle": "Discover how essential oils can support your wellness journey",
+        "title": "Everyday Aromatic Ideas",
+        "subtitle": "Traditional uses many people explore. Educational information, not medical advice.",
         "cards": {
             "sleep": {
-                "title": "Better Sleep",
-                "description": "Fall asleep faster and wake refreshed with calming blends like lavender and cedarwood."
+                "title": "Restful Evenings",
+                "description": "Many people diffuse lavender or cedarwood in the evening. Traditionally used to support a sense of calm at bedtime."
             },
             "stress": {
-                "title": "Reduced Stress",
-                "description": "Find peace and balance with anxiety-relieving oils like bergamot and ylang ylang."
+                "title": "A Sense of Calm",
+                "description": "Many people use bergamot or ylang ylang when they want a quieter moment. These scents are traditionally used to support a sense of calm."
             },
             "focus": {
-                "title": "Enhanced Focus",
-                "description": "Boost concentration and productivity naturally with peppermint and lemon."
+                "title": "A Brighter Room",
+                "description": "Many people diffuse peppermint or lemon when they want a brighter atmosphere for reading or work."
             },
             "immune": {
-                "title": "Immune Support",
-                "description": "Strengthen your body's natural defenses with tea tree and eucalyptus."
+                "title": "Crisp, Clean Scents",
+                "description": "Many people diffuse tea tree or eucalyptus for a clean, crisp scent in a room. Traditionally used in aromatic routines."
             },
             "pain": {
-                "title": "Pain Relief",
-                "description": "Soothe headaches, muscle tension, and discomfort with frankincense and chamomile."
+                "title": "Quiet Rituals",
+                "description": "Many people use diluted frankincense or chamomile on the skin as part of a calming ritual. Follow the safety notes and patch-test first."
             },
             "mood": {
-                "title": "Mood Elevation",
-                "description": "Lift your spirits and combat low moods with citrus oils like orange and grapefruit."
+                "title": "A Lighter Atmosphere",
+                "description": "Many people use citrus oils such as orange or grapefruit when they want a lighter mood in the room. Traditionally used for a pleasant scent."
             }
         }
     },
     "howToUse": {
-        "title": "Simple Ways to Use Essential Oils",
-        "subtitle": "Easy methods for maximum benefit",
+        "title": "Simple Ways to Enjoy Essential Oils",
+        "subtitle": "Aromatic ideas and diluted skin contact — not for swallowing",
         "methods": {
             "diffusion": {
                 "title": "Diffusion",
-                "description": "Add 3-5 drops to your diffuser for room-wide benefits. Perfect for creating atmosphere and enjoying aromatherapy throughout your space."
+                "description": "Add 3–5 drops to a diffuser to scent a room. A simple way to enjoy aromatherapy in a space."
             },
             "topical": {
                 "title": "Topical",
-                "description": "Dilute with carrier oil and apply to pulse points, temples, or affected areas. Always perform a patch test first."
+                "description": "Dilute with a carrier oil and apply to pulse points or temples. Always patch-test first."
             },
             "inhalation": {
                 "title": "Inhalation",
-                "description": "Breathe directly from the bottle, use a diffuser, or add to a bowl of hot water for steam inhalation."
+                "description": "Smell the oil from the bottle or use a diffuser. For steam, add a few drops to a bowl of hot water and inhale the vapor with care. Do not swallow the water or the oil."
             },
             "bath": {
                 "title": "Bath",
-                "description": "Add 5-10 drops to a warm bath for relaxation. Mix with Epsom salts or carrier oil before adding to water."
+                "description": "Mix 5–10 drops with a carrier oil or Epsom salts, then add that mixture to a warm bath."
             }
         }
     },
@@ -114,23 +114,23 @@
         "questions": [
             {
                 "question": "What are essential oils and how do they work?",
-                "answer": "Essential oils are concentrated plant extracts that capture the natural scent and beneficial properties of plants. They work through aromatherapy (inhalation) or topical application, interacting with your body's systems to promote wellness. Each oil contains unique compounds that can support physical and emotional health."
+                "answer": "Essential oils are concentrated plant extracts that carry a plant's scent. People use them as aromatherapy, by enjoying the scent or by diluting them before they touch the skin. This app explains traditional uses and safety notes. It does not describe oils as medicine."
             },
             {
-                "question": "Are essential oils safe to use internally?",
-                "answer": "Internal use of essential oils should only be done under the guidance of a qualified healthcare professional or certified aromatherapist. While some oils are generally recognized as safe for internal use in small amounts, others can be toxic. Our app provides safety information for each oil, but always consult a professional before internal use."
+                "question": "Does this app recommend swallowing essential oils?",
+                "answer": "No. This app does not recommend swallowing essential oils or using them in food or drink. Some oils are toxic if swallowed. Questions about internal use belong with a qualified healthcare professional. The safety notes in the app are educational only."
             },
             {
                 "question": "How do I choose the right essential oil for my needs?",
-                "answer": "Our app makes it easy! Search from 650+ health conditions to find recommended oils, or browse our database of 150+ essential oils by their benefits. Each oil profile includes therapeutic properties, safety considerations, and recommended uses. Start with popular oils like lavender for relaxation or peppermint for energy."
+                "answer": "Browse traditional-use notes or the library of 150+ oils. Each profile covers traditional aromatic use, diluted skin contact, and safety notes. Many people start with lavender for a calm scent or peppermint for a fresh scent."
             },
             {
                 "question": "What is the difference between pure and synthetic oils?",
-                "answer": "Pure essential oils are 100% natural plant extracts without additives or synthetic compounds. Synthetic oils are laboratory-created fragrances that may smell similar but lack therapeutic benefits. Pure oils are tested for purity and potency, ensuring you get the full wellness benefits. Our app helps you identify quality indicators for each oil."
+                "answer": "Pure essential oils are plant extracts without added synthetic fragrance. Synthetic fragrances may smell similar but are not the same plant extract. This app is a reference for traditional aromatic use. It does not promise a health result."
             },
             {
                 "question": "Can I use essential oils during pregnancy?",
-                "answer": "Some essential oils should be avoided during pregnancy, especially in the first trimester. Safe options typically include lavender, chamomile, and ylang-ylang when properly diluted. Always consult your healthcare provider before using essential oils during pregnancy. Our app now includes a dedicated Pregnancy Support section with trimester-specific safety notes, dosage guidance, and oils to avoid."
+                "answer": "Some essential oils are best avoided during pregnancy, especially in the first trimester. The pregnancy section is a safety reference with dilution notes and oils many people avoid. It is not medical advice. Talk to a healthcare professional before using any essential oil during pregnancy."
             },
             {
                 "question": "How should I store my essential oils?",
@@ -142,15 +142,15 @@
             },
             {
                 "question": "Can children use essential oils safely?",
-                "answer": "Yes, but with extra caution. Children's skin is more sensitive, so always use higher dilution ratios (1 drop per tablespoon of carrier oil for ages 2+). Some oils like eucalyptus and peppermint should be avoided for young children. Our app now includes a dedicated Kids Support section with age-specific dosage guidance and safety guidelines for each essential oil."
+                "answer": "Children's skin is more sensitive, and some oils, including eucalyptus and peppermint, are often avoided for young children. The kids section is an educational safety reference with age notes. Talk to a healthcare professional before using essential oils with children. This app does not give a dose for a child."
             },
             {
                 "question": "How many drops of essential oil should I use?",
-                "answer": "It depends on the use: For diffusing, use 3-5 drops per 100ml of water. For topical application, use a 1-3% dilution (3-6 drops per teaspoon of carrier oil for adults). For baths, use 5-10 drops mixed with a dispersant like Epsom salts. Our app provides specific recommendations for each application method."
+                "answer": "For a diffuser, a common educational note is 3–5 drops in the water reservoir. For adult skin, a common note is a 1–3% dilution in a carrier oil. For a bath, mix 5–10 drops into a carrier oil or salts before they meet the water. These are educational notes for scent and skin, not a dose for a medical condition."
             },
             {
                 "question": "What are the best essential oils for beginners?",
-                "answer": "Great starter oils include: Lavender (relaxation, sleep), Peppermint (energy, headaches), Lemon (mood, cleaning), Tea Tree (skin support, immunity), and Frankincense (overall wellness). These versatile oils have multiple uses and are generally safe when properly diluted. Our app features beginner-friendly guides and recipes."
+                "answer": "Popular starting points are lavender for a calm scent and evening routines, peppermint for a fresh scent, lemon for a bright scent and household cleaning, tea tree for skin-care routines after a patch test, and frankincense as a classic aromatic oil. Dilute before skin contact. This is not a treatment guide."
             },
             {
                 "question": "How long do essential oils last?",
@@ -158,33 +158,33 @@
             },
             {
                 "question": "Can I mix different essential oils together?",
-                "answer": "Absolutely! Blending oils can create synergistic effects and custom aromas. Our app includes 590+ expert-crafted diffuser blends and allows you to create and save your own combinations. Start with simple 2-3 oil blends and follow our blending guidelines for balanced, effective results."
+                "answer": "Yes. Blending creates a custom scent. The app includes 590+ diffuser recipes and lets you save your own. Start with two or three oils."
             },
             {
                 "question": "What's the difference between diffusing and topical application?",
-                "answer": "Diffusing releases oil molecules into the air for inhalation, affecting mood and respiratory system. It's great for ambiance and air purification. Topical application involves applying diluted oils to skin for targeted benefits. Both methods have unique advantages, and our app provides detailed guidance for each approach."
+                "answer": "Diffusing sends scent into the air. Many people use it for the atmosphere of a room. Topical use means a diluted oil on the skin and needs a carrier oil and a patch test. The app explains both as educational notes. It does not recommend swallowing oils."
             },
             {
-                "question": "Are your recommendations based on scientific research?",
-                "answer": "Our database includes information from peer-reviewed research, traditional use, and certified aromatherapy practices. While essential oils offer wellness support, our content is for informational purposes only and not intended to diagnose, treat, or cure any condition. Always consult healthcare professionals for medical concerns."
+                "question": "Where do the notes in the app come from?",
+                "answer": "Entries draw on published aromatherapy literature and traditional use. They are educational information only. This app does not diagnose, treat, cure, or prevent any disease. Talk to a healthcare professional about medical concerns."
             },
             {
                 "question": "How can the Essential Oils app help me?",
-                "answer": "Our app is your complete wellness companion! Access 650+ health conditions with recommended oils, explore 150+ essential oil profiles, discover 590+ diffuser blends, get dedicated safety guidance for pregnancy, kids, and cancer care, track your inventory, receive daily wellness tips, and save your favorite recipes. Download free on iOS and Android to start your natural wellness journey today."
+                "answer": "The app is an educational aromatherapy reference. Browse traditional-use notes, 150+ oil profiles, and 590+ diffuser recipes. Read safety notes for pregnancy and children, track the oils you own, and save recipes. Free on iOS and Android."
             }
         ]
     },
     "testimonials": {
         "title": "Loved by Thousands",
-        "subtitle": "Join our community of wellness enthusiasts",
+        "subtitle": "People who blend and learn aromatherapy",
         "quotes": [
             {
-                "text": "This app has transformed my wellness routine! The health protocols are spot-on, and tracking my oil inventory saves me so much time. Highly recommend for anyone serious about natural health.",
+                "text": "The oil library and safety notes are clear, and tracking my inventory saves me time. I recommend it to anyone learning aromatherapy.",
                 "author": "Sarah Johnson",
                 "handle": "@sarahwellness"
             },
             {
-                "text": "As a beginner, the guided onboarding and expert recipes made blending diffuser mixes easy and fun. The app's search feature helps me find oils for specific needs quickly.",
+                "text": "As a beginner, the recipes made blending diffuser mixes easy and fun. Search helps me find an oil or a recipe quickly.",
                 "author": "Lisa Chen",
                 "handle": "@lisaromatherapy"
             },
@@ -194,15 +194,15 @@
                 "handle": "@emilyoils"
             },
             {
-                "text": "The 650+ health conditions and protocols feature is a game-changer. I can now find natural solutions for common issues with medically researched guidance. Perfect for my daily wellness needs!",
+                "text": "The traditional-use library is easy to browse, and the safety notes remind me to check before I diffuse or dilute. It has become my everyday aromatherapy reference.",
                 "author": "Anna Rivera",
-                "handle": "@annanaturalhealth"
+                "handle": "@annarecipes"
             }
         ]
     },
     "download": {
-        "title": "Start Your Wellness Journey Today",
-        "subtitle": "Download now and get instant access to 650+ health conditions, 150+ oils, and dedicated Pregnancy, Kids & Cancer Support guides",
+        "title": "Start Exploring Today",
+        "subtitle": "Download the educational reference: 150+ oils, 590+ diffuser recipes, and safety notes for pregnancy and children. Rated 4.9.",
         "button": "Download Free on App Store",
         "buttonMobile": "Download Free<br>on App Store",
         "appStoreAlt": "Download on App Store",
@@ -217,20 +217,20 @@
         "emailTitle": "Share via Email"
     },
     "subscribe": {
-        "title": "Get Weekly Wellness Tips",
-        "subtitle": "Subscribe for exclusive promotions, new blend recipes, and expert health tips delivered to your inbox",
+        "title": "Aromatherapy Notes by Email",
+        "subtitle": "Occasional recipes, app news, and educational notes. No medical advice.",
         "privacy": "🔒 We respect your privacy. Unsubscribe at any time."
     },
     "footer": {
         "about": {
             "title": "About Essential Oils Guide & Recipes.",
-            "description": "Essential oils, aromatherapy, and diffuser recipes — all in one smart app to make wellness simple and effective. Expert insights, smart tools, and real-world tips for your natural wellness journey."
+            "description": "Essential oils, diffuser recipes, and safety notes in one app — an educational aromatherapy reference for blending and learning."
         },
         "siteLinks": {
             "title": "Site links.",
             "home": "Home",
             "benefits": "Benefits",
-            "health": "Health",
+            "health": "Ideas",
             "howToUse": "How to Use",
             "faq": "FAQ",
             "download": "Download",
@@ -244,7 +244,8 @@
         },
         "copyright": "© Copyright Essential Oils Guide & Recipes",
         "designBy": "Design by styleshout",
-        "disclaimer1": "For informational purposes only. Not intended for medical diagnosis, treatment, cure, or prevention. Statements not evaluated by the Food and Drug Administration.",
+        "banner": "Educational information only, not medical advice. This app does not diagnose, treat, cure or prevent any disease. Talk to a healthcare professional before using essential oils, especially during pregnancy, with children, pets, or if you have a medical condition.",
+        "disclaimer1": "Educational information only, not medical advice. This app does not diagnose, treat, cure or prevent any disease. Talk to a healthcare professional before using essential oils, especially during pregnancy, with children, pets, or if you have a medical condition. Statements have not been evaluated by the U.S. Food and Drug Administration.",
         "disclaimer2": "Independently developed by Appostu SRL. This app contains original content and is not affiliated with, endorsed by, or sponsored by any essential oil company or brand.",
         "backToTop": "Back to Top"
     },

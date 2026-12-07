@@ -1,62 +1,68 @@
 Essential Oils Guide & Recipes
-Aromatherapy & Blends
+Subtitle (21/30): Aromatherapy & Blends
+Play short description (62/80): 150+ oils, 590+ diffuser recipes, and safety notes. Rated 4.9.
+Promotional text (142/170): Educational aromatherapy reference: 150+ oils, 590+ diffuser recipes, safety notes for pregnancy and children, and a shopping list. Rated 4.9.
 
-150+ essential oils. 650+ conditions. Now with dedicated Pregnancy, Kids & Cancer Support guides.
-Rated 4.9 by thousands — the most complete natural wellness reference for blending, tracking, and everyday aromatherapy.
+No keyword field is stored in this repo. In App Store Connect, keep the keyword field at or under 100 characters. Do not paste the field labels above into the store description.
 
-Essential oils, aromatherapy, and diffuser recipes — all in one smart app to make wellness simple and effective. Whether you're blending your first diffuser mix or supporting your family through pregnancy, childhood, or cancer care, this app delivers expert insights, smart tools, and real-world guidance for your natural wellness journey.
+—
+Educational information only, not medical advice. This app does not diagnose, treat, cure or prevent any disease. Talk to a healthcare professional before using essential oils, especially during pregnancy, with children, pets, or if you have a medical condition. Statements have not been evaluated by the U.S. Food and Drug Administration.
 
- NEW: Pregnancy, Kids & Cancer Support
-• Dedicated Safety Guides: Purpose-built sections for pregnancy, young children, and cancer care — each with its own overview, dosage guidance, and safety disclaimers.
-• 220+ Specialized Conditions: From common pregnancy discomforts and child-specific ailments to cancer treatment support and wellbeing.
-• Safety-First Approach: Clear guidance on what to use, how to dilute, and when to avoid certain oils altogether.
+Essential Oils Guide & Recipes is an educational aromatherapy reference. Rated 4.9 by thousands of people who blend, track, and learn about essential oils.
 
- Health Conditions & Protocols
-• 650+ Health Conditions: From common concerns like colds, insomnia, and anxiety to specialized areas such as allergies, heart palpitations, and menopause.
-• Medically Researched Protocols: Clear essential oil protocols with application methods and safety considerations.
-• Multiple Techniques: Oral, topical, inhalation, retention, and dietary wellness approaches.
-• Favorites & Notes: Save health conditions and add personal observations.
+Whether you are mixing a first diffuser recipe or looking up safety notes for pregnancy and children, the app keeps oil profiles, recipes, and your collection in one place.
 
- Complete Oil Reference
-• 150+ Essential Oils Database: Explore single oils, proprietary blends, and roll-ons with in-depth profiles.
-• Pro Usage Guide: Trusted applications, safety notes, and therapeutic perks for daily wellness.
-• Quick Oil Search: Find oils fast by name, symptom, or goal.
+Safety notes for pregnancy and children
+• Educational sections for pregnancy and for infants and children, with dilution notes by age and trimester and oils many people avoid.
+• A safety-first reference: what to dilute, what many people skip, and when to talk to a healthcare professional.
+• Not a care plan and not medical advice.
 
- Advanced Tracking Tools
-• Personal Inventory: Track owned oils and receive smart restock suggestions.
-• Favorite Blends: Save and revisit your go-to diffuser recipes instantly.
-• Enhanced Shopping List: Create lists with notes and purchase tracking.
-• MyOils Updates: See recently used oils for smoother daily routines.
+Traditional-use library
+• A large library of traditional aromatherapy notes for everyday routines, rest, and the atmosphere of a room.
+• Each entry is educational: ideas for the diffuser and for diluted skin contact, plus safety notes.
+• Save entries and add your own observations.
+• The app does not recommend swallowing oils. It does not present ingestion as a way to use them.
 
- Expert Content & Recipes
-• Daily Oil Spotlight: Fresh tips, education, and seasonal inspiration.
-• 100+ Diffuser Blends: Crafted for focus, calm, energy, sleep, and mood.
-• Step-by-Step Instructions: Simple, safe, and beginner-friendly guidance.
-• Built for Enthusiasts: Ideal for beginners and experienced users.
+Oil reference
+• 150+ essential oil profiles, including single oils and blends.
+• Traditional uses, safety notes, and ideas for aromatic use or diluted skin contact.
+• Search by oil name or by the kind of atmosphere you want.
 
- Smart Features
-• Guided Onboarding to get you started quickly.
-• Available Blends based on your current oil inventory.
-• Advanced Search by symptom, treatment type, protocol, technique, or oil.
-• Recently Viewed for quick access to past content.
-• Notes for saving custom blends and ideas.
-• Local Notifications with reminders and daily wellness tips.
+Tracking tools
+• Personal inventory, with restock suggestions.
+• Favorite diffuser recipes.
+• Shopping list with notes and purchase history.
+• Recently viewed oils.
 
- Why This Guide Stands Out
-• All-in-One Depth: One of the most complete essential oil reference apps available.
-• Expert-Reviewed Content: Information you can trust and use confidently.
-• Time-Saving Tools: Designed for everyday use and creative blending.
-• Community Favorite: Rated 4.9 by thousands of essential oil users worldwide.
-• Always Evolving: Regular updates with new oils, blends, and protocols.
+Recipes and daily notes
+• A daily oil spotlight with educational notes, not health promises.
+• 590+ diffuser recipes people use for a brighter room, a sense of calm, or a restful evening.
+• Step-by-step aromatic instructions for beginners.
+• Built for people who are new to essential oils and for people who already blend.
 
-Start your aromatherapy journey today — explore, track, blend, and support your wellness naturally.
+Practical features
+• Guided onboarding.
+• Recipes you can make with the oils you already own.
+• Search across oils, recipes, and traditional-use notes.
+• Recently viewed.
+• Notes for your own blends.
+• Optional reminders and daily notes.
+
+Why people keep it
+• One reference for oils, recipes, safety notes, and a shopping list.
+• Clear safety notes, including for pregnancy and children.
+• Tools for everyday blending.
+• Rated 4.9 by thousands of essential oil users.
+• Updated with new oils and recipes.
+
+Explore, track, and blend — an educational aromatherapy reference.
 
 —
 Terms of Service: https://essentialoils.app/termsofuse.html
 Privacy Policy: https://essentialoils.app/privacypolicy.html
 
 —
-Legal Disclaimer
-For informational purposes only. Not intended for medical diagnosis, treatment, cure, or prevention. Statements not evaluated by the Food and Drug Administration.
+Legal disclaimer
+Educational information only, not medical advice. This app does not diagnose, treat, cure or prevent any disease. Talk to a healthcare professional before using essential oils, especially during pregnancy, with children, pets, or if you have a medical condition. Statements have not been evaluated by the U.S. Food and Drug Administration.
 
 Independently developed by Appostu SRL. This app contains original content and is not affiliated with, endorsed by, or sponsored by any essential oil company or brand.
