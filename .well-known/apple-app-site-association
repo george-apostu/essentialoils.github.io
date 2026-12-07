@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["884BC69BR3.com.appostu.OilCompass"],
+        "components": [
+          { "/": "/oil/*" },
+          { "/": "/blend/*" },
+          { "/": "/condition/*" },
+          { "/": "/search/*" }
+        ]
+      }
+    ]
+  }
+}
